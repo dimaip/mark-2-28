@@ -203,7 +203,7 @@ function timeline(items) {
     { label: 'Reception', test: g => g === 'reception' }
   ];
   const W = 1080, L = 180, R = 978;
-  // Piece-wise scale so pre-BCE and 1st–4th c. CE are both readable
+  // Expand the period around the Gospels on the time axis.
   const x = yr => {
     if (yr < -200) return L + ((yr + 600) / 400) * 140;
     if (yr <= 100) return L + 140 + ((yr + 200) / 300) * 420;
@@ -229,7 +229,7 @@ function timeline(items) {
     out += `<text x="${x(t.yr)}" y="${H - 10}" class="tl-axis" text-anchor="middle">${t.lbl}</text>`;
   });
   out += `<rect x="${x(65)}" y="${top - 8}" width="${x(95) - x(65)}" height="${H - 28 - top + 8}" class="tl-band"/>`;
-  out += `<text x="${(x(65) + x(95)) / 2}" y="${top - 14}" class="tl-band-label" text-anchor="middle">Mark–Luke</text>`;
+  out += `<text x="${(x(65) + x(95)) / 2}" y="${top - 14}" class="tl-band-label" text-anchor="middle">Gospels</text>`;
 
   rows.forEach((row, ri) => {
     const cy = top + ri * rowH + rowH / 2;
@@ -354,9 +354,9 @@ function renderModels() {
 const BEAR = {
   supports: { sym: '+', label: 'supports' },
   strains: { sym: '−', label: 'strains' },
-  neutral: { sym: '·', label: 'neutral' }
+  neutral: { sym: '·', label: 'neutral for' }
 };
-const bearTag = (b, m) => `<span class="bear bear-${b}"><span class="bear-sym" aria-hidden="true">${BEAR[b].sym}</span>${BEAR[b].label} ${m}</span>`;
+const bearTag = (b, m) => `<span class="bear bear-${b}"><span class="bear-sym" aria-hidden="true">${BEAR[b].sym}</span>${m ? BEAR[b].label + ' ' + m : b}</span>`;
 
 function point(p) {
   return `<li>${rich(p.text)}${p.ref ? ` <span class="ref">— ${refLinks(p.ref)}</span>` : ''} ${basisTag(p.basis)}</li>`;
@@ -512,7 +512,7 @@ function renderRest() {
   $('#assessment').innerHTML = `
     <div class="wrap-wide">
       <article class="assess">
-        <span class="sec-num">07 </span><p class="assess-label">${esc(S.label)}</p>
+        <span class="sec-num">7 </span><p class="assess-label">${esc(S.label)}</p>
         <h2>${esc(S.title)}</h2>
         <p class="assess-verdict">${rich(S.verdict)}</p>
         <p class="assess-odds">${rich(S.odds)}</p>
