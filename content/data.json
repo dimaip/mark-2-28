@@ -580,13 +580,6 @@
             "basis": "read",
             "note": "Generic reading on p. 44 (alongside greater-than-David on p. 133)",
             "bib": "LaCocque 2015"
-          },
-          {
-            "year": 2025,
-            "name": "Gleb Yastrebov",
-            "basis": "reported",
-            "note": "Lecture 5a tentatively includes Jesus and humanity.",
-            "bib": "Yastrebov"
           }
         ],
         "note": "Anthropological ≠ humanitarian: claiming human authority over the Sabbath (Ps 8 dominion) is a stronger claim than prioritizing hunger over ritual."
@@ -2182,14 +2175,6 @@
             "basis": "read",
             "note": "Hom. Matt. 39.3: recognizes both personal lordship and common humanity",
             "bib": "Chrysostom, Hom. Matt. 39.3"
-          },
-          {
-            "year": 2025,
-            "name": "Gleb Yastrebov",
-            "side": "anthro",
-            "basis": "reported",
-            "note": "Lecture 5a tentatively reads the two sayings inclusively.",
-            "bib": "Yastrebov"
           }
         ]
       }
@@ -2791,11 +2776,6 @@
       "cite": "Adela Yarbro Collins, Mark: A Commentary, Hermeneia (Fortress, 2007), pp. 6, 203–5, 345–47.",
       "basis": "read",
       "url": "https://bible-canvas.app/?verse=mark-2-23&reader=commentary"
-    },
-    {
-      "key": "Yastrebov",
-      "cite": "Gleb Yastrebov, Lecture 5a, “Суббота в Евангелиях. Эпизод с колосьями” (lecture summarized in study notes).",
-      "basis": "reported"
     },
     {
       "key": "Yoma 85b",
