@@ -1,0 +1,2795 @@
+{
+  "meta": {
+    "title": "Who Is Lord of the Sabbath?",
+    "subtitle": "Mark 2:23–28 — primary texts, explanatory models, arguments",
+    "lede": "The disciples pluck grain. Jesus answers a question about their conduct with a story about David, a maxim about humanity and a claim about the Son of Man. Does “so then” (ὥστε) connect two ways of speaking about humanity? Or does the story explain why one person can answer for the others? The question of who speaks for the Sabbath is distinct from how the sayings came together.",
+    "basisLegend": {
+      "read": "Relevant passage checked directly in the cited text or apparatus",
+      "review": "Known through a review, abstract or limited preview",
+      "reported": "Known through another account or research notes"
+    },
+    "credit": "Greek Gospel text and editorial highlighting based on OpenGNT 3.3 via Synoptic Canvas (CC BY-SA 4.0). English translations, apparatus summaries and judgments are editorial."
+  },
+  "passage": {
+    "reference": "Mark 2:23–28",
+    "source": "OpenGNT 3.3",
+    "readings": [
+      {
+        "id": "christ",
+        "label": "Personal / Christological",
+        "greek": "κύριός ἐστιν ὁ υἱὸς τοῦ ἀνθρώπου",
+        "translit": "kyrios estin ho huios tou anthrōpou",
+        "gloss": "The Son of Man [Jesus] is lord even of the Sabbath",
+        "anchor": "Mark 2:10 and 3:28 point toward Jesus. Does the David story also imply royal authority?",
+        "defendedBy": "Boring and Beavis on personal authority, France and Marcus on Davidic resonance"
+      },
+      {
+        "id": "anthro",
+        "label": "Anthropological / Generic",
+        "greek": "ἄνθρωπος // ὁ υἱὸς τοῦ ἀνθρώπου",
+        "translit": "anthrōpos // ho huios tou anthrōpou",
+        "gloss": "Humanity (including Jesus) stands over the Sabbath",
+        "anchor": "The verbal link with v. 27, Psalm 8:4–8 and a possible Aramaic idiom (bar ʾĕnāšā, “human being”)",
+        "defendedBy": "LaCocque and Crossley in different forms. Dunn considers this for earlier tradition."
+      }
+    ],
+    "verses": [
+      {
+        "n": 23,
+        "greek": "Καὶ ἐγένετο αὐτὸν ἐν τοῖς σάββασιν παραπορεύεσθαι διὰ τῶν σπορίμων, καὶ οἱ μαθηταὶ αὐτοῦ ἤρξαντο ὁδὸν ποιεῖν τίλλοντες τοὺς στάχυας.",
+        "english": "And it happened that on the Sabbath he was passing through the grainfields, and his disciples began to make their way plucking the heads of grain.",
+        "note": "Mark leaves hunger and eating implicit at most. Matthew 12:1 names both. Luke 6:1 describes rubbing the grain in the hands and eating it."
+      },
+      {
+        "n": 24,
+        "greek": "καὶ οἱ Φαρισαῖοι ἔλεγον αὐτῷ· Ἴδε τί ποιοῦσιν τοῖς σάββασιν [both:ὃ οὐκ ἔξεστιν];",
+        "english": "And the Pharisees were saying to him, “Look! Why are they doing on the Sabbath [both:what is not lawful]?”",
+        "note": "The objection concerns permission on the Sabbath. Compare the language of what is lawful in 2:26, 3:4, 6:18, 10:2 and 12:14."
+      },
+      {
+        "n": 25,
+        "focus": true,
+        "greek": "Καὶ λέγει αὐτοῖς· Οὐδέποτε ἀνέγνωτε τί ἐποίησεν Δαυὶδ ὅτε χρείαν ἔσχεν καὶ ἐπείνασεν [christ:αὐτὸς καὶ οἱ μετ᾽ αὐτοῦ],",
+        "english": "And he says to them, “Have you never read what David did when he had need and grew hungry, [christ:he and those who were with him]?",
+        "note": "Hunger enters Mark’s narrative only here, attached explicitly to David and his companions."
+      },
+      {
+        "n": 26,
+        "focus": true,
+        "greek": "πῶς εἰσῆλθεν εἰς τὸν οἶκον τοῦ Θεοῦ [both:ἐπὶ Ἀβιαθὰρ ἀρχιερέως] καὶ τοὺς ἄρτους τῆς προθέσεως ἔφαγεν, [both:οὓς οὐκ ἔξεστιν φαγεῖν] εἰ μὴ τοὺς ἱερεῖς, καὶ [christ:ἔδωκεν καὶ τοῖς σὺν αὐτῷ οὖσιν];",
+        "english": "How he entered the house of God [both:in the time of Abiathar the high priest] and ate the loaves of the Presence, [both:which it is not lawful to eat] except for the priests, and [christ:gave also to those who were with him]?”",
+        "note": "Key OT shift: in 1 Sam 21:2–7 (MT) and 22:9–10, David arrives alone and the priest Ahimelech gives him the bread. Mark shifts agency to David giving bread to companions."
+      },
+      {
+        "n": 27,
+        "focus": true,
+        "greek": "Καὶ ἔλεγεν αὐτοῖς· Τὸ σάββατον [anthro:διὰ τὸν ἄνθρωπον ἐγένετο] καὶ οὐχ ὁ ἄνθρωπος διὰ τὸ σάββατον·",
+        "english": "And he was saying to them, “The Sabbath [anthro:came into being for the human being], and not the human being for the Sabbath.",
+        "note": "The renewed introduction Καὶ ἔλεγεν αὐτοῖς may mark a join. Luke 6:5 retains the introduction without the maxim. Matthew 12:8 has neither."
+      },
+      {
+        "n": 28,
+        "focus": true,
+        "greek": "[both:ὥστε] κύριός ἐστιν [christ:ὁ Υἱὸς τοῦ ἀνθρώπου] [christ:καὶ τοῦ σαββάτου].",
+        "english": "[both:So then], [christ:the Son of Man] is lord [christ:even of the Sabbath].”",
+        "note": "What does ὥστε sum up? The translation follows the usual punctuation. Beavis reads v. 28 as a comment to the audience. Capitalization and the colored highlights reflect editorial choices."
+      }
+    ],
+    "comparisonTable": {
+      "caption": "Mark 2:23–28 alongside 1 Samuel 21 and the Synoptic parallels",
+      "basis": "Checked directly against Rahlfs LXX / MT and OpenGNT 3.3",
+      "columns": [
+        "Feature",
+        "1 Sam 21:1–6 (MT 21:2–7)",
+        "Mark 2:23–28",
+        "Matthew 12:1–8",
+        "Luke 6:1–5"
+      ],
+      "rows": [
+        [
+          "Disciples’ hunger / eating",
+          "—",
+          "Neither stated; plucking while making a way",
+          "Explicitly hungry; pluck and eat",
+          "Pluck, rub with hands, and eat (no hunger stated)"
+        ],
+        [
+          "Who is with David?",
+          "David arrives alone; mentions young men elsewhere",
+          "Companions mentioned twice, with different wording",
+          "“He and those with him” (plural “ate”)",
+          "“He and those with him”"
+        ],
+        [
+          "Who gives the bread?",
+          "The priest (Ahimelech) gives it to David (also 22:9–10)",
+          "David enters, eats, and gives to those with him",
+          "David enters and they eat (no giving verb)",
+          "David takes, eats, and gives to those with him"
+        ],
+        [
+          "Priest named",
+          "Ahimelech (LXX Αβιμελεχ)",
+          "“In the time of Abiathar the high priest”",
+          "Omitted",
+          "Omitted"
+        ],
+        [
+          "Other grounds",
+          "Purity inquiry and replacement of loaves (cf. Lev 24:8–9)",
+          "Verse 27: Sabbath made for the human being",
+          "Priests in Temple (Num 28), greater than Temple, Hos 6:6",
+          "None between David and v. 5"
+        ],
+        [
+          "Concluding connective",
+          "—",
+          "Inferential ὥστε (“so then”); “even of the Sabbath”",
+          "Explanatory γάρ (“for”); no “even”",
+          "Renewed speech introduction, no ὥστε or “even” in the printed text"
+        ]
+      ]
+    },
+    "comparisonNote": "Read Mark before importing Matthew’s hunger or Luke’s eating. Notice also how Mark’s shared verbal hinge is restriction (οὐκ ἔξεστιν in vv. 24 and 26, answered by ἔξεστιν in 3:4), whereas Matthew adds explicit cultic and prophetic arguments (Temple priests and Hos 6:6).",
+    "na28": {
+      "apparatusTranscription": "At 2:26 NA28 lists D, W, Old Latin and the Sinaitic Syriac for omission of the Abiathar phrase. At 2:27–28 the variation unit runs from Καὶ ἔλεγεν αὐτοῖς through ὥστε. D substitutes λέγω δὲ ὑμῖν (“but I say to you”). W has an abbreviated maxim with ἐκτίσθη (“was created”) and retains ὥστε.",
+      "howToRead": [
+        "D moves directly to lordship, with related Old Latin readings. The result resembles the shorter Synoptic endings. Harmonization is one possible explanation.",
+        "Codex Washingtonianus (W) does not omit v. 27: it preserves a shortened maxim using explicit creation wording. Treating “D and W” as a single Western witness for omission conflates two distinct receptions (Lorenz 2022, pp. 653, 766–67).",
+        "Neither D nor W preserves the exact sequence required by Nina Collins’s proposed pre-interpolation Greek text on p. 63 (where καὶ ἔλεγεν αὐτοῖς stood immediately before ὥστε)."
+      ],
+      "credit": "NA28, units 41.2.26/2 and 41.2.27/1. Accents supplied in the variants. Compare Lorenz (2022) and Willker (2015)."
+    }
+  },
+  "evidence": {
+    "summary": "Four groups of sources, from Scripture to later reception.",
+    "overview": "Compare the wording first. A rule about rescuing someone, a story about sacred bread and a later manuscript variant answer different questions. Dates are approximate. The timeline groups related texts and uses representative dates where composition is disputed.",
+    "groups": [
+      {
+        "id": "scripture",
+        "tone": "both",
+        "title": "Scriptural anchors (HB / LXX)",
+        "summary": "The explicit and implicit OT texts invoked or echoed across vv. 23–28.",
+        "items": [
+          {
+            "siglum": "1 Sam 21:1–6",
+            "short": "1 Sam 21",
+            "name": "David and the holy bread at Nob (MT 21:2–7; LXX 1 Kgdms 21:2–7)",
+            "date": "First millennium BCE, date disputed",
+            "year": -550,
+            "milieu": "Explicit scriptural anchor",
+            "tone": "both",
+            "attests": "τοὺς ἄρτους τῆς προθέσεως matches 1 Kgdms 21:7 LXX. David arrives alone; the priest Ahimelech inquires about purity and gives him the bread.",
+            "note": "David says he has arranged to meet young men. The story records neither his eating nor his sharing, gives no explicit Sabbath date and grants no royal exemption.",
+            "source": "Botner 2018; Meier 2009, pp. 275–78",
+            "basis": "read"
+          },
+          {
+            "siglum": "1 Sam 22:9–19",
+            "short": "1 Sam 22",
+            "name": "Doeg’s report and Ahimelech’s defense before Saul",
+            "date": "First millennium BCE, date disputed",
+            "year": -550,
+            "milieu": "Immediate sequel in Samuel",
+            "tone": "both",
+            "attests": "Doeg again calls the priest the giver (22:9–10). Ahimelech defends himself by invoking David’s exceptional loyalty, kinship, and standing in Saul’s household (22:14–15).",
+            "note": "Saul charges conspiracy. Ahimelech pleads ignorance and explains his trust in David. The massacre in vv. 16–19 gives the episode political stakes, without settling a question of priestly law.",
+            "source": "Botner 2017, pp. 96–104; Bowes 2022",
+            "basis": "read"
+          },
+          {
+            "siglum": "Lev 24:5–9",
+            "short": "Lev 24",
+            "name": "Law of the bread of the Presence",
+            "date": "Persian period",
+            "year": -450,
+            "milieu": "Priestly Torah",
+            "tone": "both",
+            "attests": "The loaves are arranged each Sabbath (v. 8). Aaron and his sons are to eat them in a holy place (v. 9).",
+            "note": "Adjacent clauses link Sabbath cultic service and priestly restriction. Thiessen (2020) builds a suppressed a fortiori chain from this juxtaposition; Levenson (2024) notes that both bread and day are holy.",
+            "source": "Thiessen 2020, pp. 158–60; Levenson 2024, pp. 156–57",
+            "basis": "read"
+          },
+          {
+            "siglum": "Gen 1:26–2:3",
+            "short": "Gen 1–2",
+            "name": "Humanity (Day 6) and Sabbath rest (Day 7)",
+            "date": "exilic / Persian",
+            "year": -480,
+            "milieu": "Creation theology",
+            "tone": "anthro",
+            "attests": "Repeated ἐγένετο in Gen 1 LXX; humanity created in God’s image with dominion over creatures, followed by God blessing the seventh day.",
+            "note": "Boring and Meier hear creation language in 2:27. Genesis gives a sequence. Mark’s maxim goes further by stating whom the day serves.",
+            "source": "Meier 2009, pp. 282–84; Boring 2006, p. 89",
+            "basis": "read"
+          },
+          {
+            "siglum": "Exod 16, 20, 23, 31, 34 and Deut 5, 23",
+            "short": "Exod / Deut",
+            "name": "Sabbath gift, harvest ban, and neighbor’s crop",
+            "date": "pre-exilic / Persian",
+            "year": -420,
+            "milieu": "Torah legislation",
+            "tone": "none",
+            "attests": "Exod 16:22–30 combines a gift of rest with a ban on gathering manna. Exod 31:12–17 prescribes death for profanation. Exod 34:21 includes harvest time. Deut 23:25 (Hebrew 23:26) permits hand-plucking in a neighbor’s crop without discussing the Sabbath.",
+            "note": "Shows that being a “gift” for refreshment (Exod 23:12; Deut 5:14) never implied individual license to override the work prohibition.",
+            "source": "Boring 2006, pp. 89–90; Doering 2015, pp. 37–40",
+            "basis": "read"
+          },
+          {
+            "siglum": "Ps 8:4–8",
+            "short": "Ps 8",
+            "name": "“What is man … or the son of man?” (MT 8:5–9)",
+            "date": "First millennium BCE, date disputed",
+            "year": -350,
+            "milieu": "Hebrew poetic parallelism",
+            "tone": "both",
+            "attests": "Psalm 8:5 LXX pairs ἄνθρωπος with υἱὸς ἀνθρώπου. The subsequent lines describe delegated rule and name livestock, wild animals, birds and fish.",
+            "note": "Supports Dunn’s pre-Markan parallelism and Yarbro Collins’s royal-Adamic riddle. Crucial limit: Ps 8 lists living creatures under human rule, never divine commandments.",
+            "source": "Dunn 2013, pp. 21–22; Owen 2013, pp. 120–21; Yarbro Collins 2007, pp. 203–5",
+            "basis": "read"
+          },
+          {
+            "siglum": "Dan 7:9–14 & Ps 110:1",
+            "short": "Dan 7 / Ps 110",
+            "name": "“One like a son of man” and David’s “Lord”",
+            "date": "c. 165 BCE (Dan 7)",
+            "year": -165,
+            "milieu": "Apocalyptic & royal enthronement",
+            "tone": "christ",
+            "attests": "Dan 7:13–14 grants dominion and kingdom to “one like a son of man” (echoed in Mark 13:26; 14:62). Ps 110:1 (“The Lord said to my Lord”) is cited by Jesus in Mark 12:35–37.",
+            "note": "Neither text mentions Sabbath lordship directly, but Mark 14:61–62 and 12:35–37 join Messiah, David, Lord, and Son of Man at the Gospel’s climax.",
+            "source": "Dunn 2013, pp. 33–34; Evans 2011, p. 1226; Marcus 2000, pp. 245–46",
+            "basis": "read"
+          }
+        ]
+      },
+      {
+        "id": "second-temple",
+        "tone": "none",
+        "title": "Jewish contexts around the turn of the era",
+        "summary": "These works differ in date, genre and community. Some dates overlap or follow Mark.",
+        "items": [
+          {
+            "siglum": "11QTª 57–58 & 11Q5 XXVII",
+            "short": "11QTª / 11Q5",
+            "name": "Temple Scroll (Law of the King) & David’s Sabbath songs",
+            "date": "Temple Scroll, 2nd–1st c. BCE • 11Q5, 1st c. CE",
+            "year": -120,
+            "milieu": "Qumran",
+            "tone": "christ",
+            "attests": "Botner compares the distribution of spoil in 11QTempleᵃ 58.11–15 with 1 Sam 30:21–25. The list in 11Q5 XXVII credits David with songs for Sabbath offerings.",
+            "note": "The spoil ruling already has statutory force in 1 Sam 30:25. The comparison shows how a royal precedent could travel, with no direct evidence of a similar rule at Nob.",
+            "source": "Botner 2017, pp. 96–104; Wise–Abegg–Cook 1996, pp. 452, 499",
+            "basis": "read"
+          },
+          {
+            "siglum": "1QS 11.20",
+            "short": "1QS 11.20",
+            "name": "A possible individual reading of Psalm 8",
+            "date": "c. 100 BCE",
+            "year": -100,
+            "milieu": "Qumran",
+            "tone": "both",
+            "attests": "Owen reports a supralinear letter he in בן האדם at 1QS XI.20 and proposes a link to Psalm 8.",
+            "note": "The article alone cannot decide whether a particular person is in view. Owen presents the interpretation as a possibility.",
+            "source": "Owen 2013, p. 121 n. 23",
+            "basis": "read"
+          },
+          {
+            "siglum": "1 Macc 2:29–41",
+            "short": "1 Macc 2",
+            "name": "Mattathias permits defensive fighting on Sabbath",
+            "date": "c. 100 BCE",
+            "year": -95,
+            "milieu": "Hasmonean Judea",
+            "tone": "none",
+            "attests": "After a group refusing to fight is killed, Mattathias and his companions resolve to resist attack on the Sabbath.",
+            "note": "Pre-rabbinic control for “saving life.” Highlights how sharply Mark 3:1–6 expands “saving life vs. killing” to a non-fatal withered hand.",
+            "source": "Boring 2006, p. 90; Back 2011, pp. 2623–25",
+            "basis": "read"
+          },
+          {
+            "siglum": "CD X–XI & 4Q265",
+            "short": "CD / 4Q265",
+            "name": "Damascus Document & Miscellaneous Rules on Sabbath",
+            "date": "2nd–1st c. BCE",
+            "year": -70,
+            "milieu": "Qumran halakhah",
+            "tone": "none",
+            "attests": "CD X.22–23 regulates prepared food and what is found in the field. The reading of the latter clause is disputed. In 4Q265 a garment may be used for rescue from water, with limits on implements.",
+            "note": "What counts as work, which method is permitted and whether a life is in danger are different questions.",
+            "source": "Doering 2015, pp. 38–40, 45; Wise–Abegg–Cook 1996, pp. 68–69, 280",
+            "basis": "read"
+          },
+          {
+            "siglum": "Jub. 2 & 50",
+            "short": "Jubilees",
+            "name": "Book of Jubilees on Sabbath as Israel’s covenant sign",
+            "date": "c. 160–150 BCE",
+            "year": -155,
+            "milieu": "Second Temple Judea",
+            "tone": "none",
+            "attests": "Angelic orders keep Sabbath and Israel is singled out among the nations (2:17–22, 31). Profanation incurs death (2:25–27). Sanctuary offerings are permitted (50:10–11).",
+            "note": "Shows that treating Sabbath as a joyous gift coexisted with strict death-penalty boundaries; contrasts sharply with any universal human autonomy.",
+            "source": "Boring 2006, pp. 89–90; Doering 2015, pp. 56–57",
+            "basis": "read"
+          },
+          {
+            "siglum": "1 En 46–71",
+            "short": "1 Enoch",
+            "name": "Parables (Similitudes) of Enoch",
+            "date": "late 1st c. BCE – 1st c. CE",
+            "year": 10,
+            "milieu": "Jewish apocalyptic",
+            "tone": "none",
+            "attests": "Presents “that Son of Man” / “Chosen One” seated on the throne of glory exercising divine judicial authority (46; 62:5; 69:29).",
+            "note": "Dunn finds no counterpart here to the two earthly prerogatives in Mark 2. Walck sees a broader analogy in the exercise of delegated authority.",
+            "source": "Dunn 2013, pp. 18–34; Walck 2013, pp. 240–41; Nickelsburg–VanderKam 2012",
+            "basis": "read"
+          },
+          {
+            "siglum": "Philo",
+            "short": "Philo",
+            "name": "Life of Moses 2.21–22",
+            "date": "First half of 1st c. CE",
+            "year": 40,
+            "milieu": "Alexandria",
+            "tone": "none",
+            "attests": "Philo extends Sabbath rest to plants and objects even to picking produce.",
+            "note": "This makes the objection to plucking intelligible. It cannot establish how every group classified a handful of grain.",
+            "source": "Philo; Doering 2015, p. 40 n. 26",
+            "basis": "read"
+          }
+        ]
+      },
+      {
+        "id": "markan",
+        "tone": "christ",
+        "title": "Mark’s internal controls (c. 70 CE)",
+        "summary": "Immediate narrative grammar inside Mark that constrains how 2:28 is heard.",
+        "items": [
+          {
+            "siglum": "Mark 2:10",
+            "short": "Mk 2:10",
+            "name": "The Son of Man’s authority to forgive sins on earth",
+            "date": "c. 70 CE",
+            "year": 70,
+            "milieu": "18 verses before 2:28",
+            "tone": "christ",
+            "attests": "The first singular Son of Man saying in Mark links the visible healing of the paralytic to authority to forgive sins on earth.",
+            "note": "Conditions the reader to hear 2:28’s καί (“even/also of the Sabbath”) as a second exercise of Jesus’ personal authority.",
+            "source": "Dunn 2013, pp. 19–21; Meier 2009, p. 292; Williams 2023, pp. 134–36",
+            "basis": "read"
+          },
+          {
+            "siglum": "Mark 3:1–6",
+            "short": "Mk 3:1–6",
+            "name": "Healing the withered hand on the Sabbath",
+            "date": "c. 70 CE",
+            "year": 70,
+            "milieu": "Paired Sabbath dispute",
+            "tone": "christ",
+            "attests": "The narrator calls the man ἄνθρωπος (3:1). Jesus asks whether it is lawful to do good or harm, save life or kill. He heals the hand. His opponents then plan his death.",
+            "note": "The story puts a concrete human need beside the dispute about permission. No immediate threat to the patient’s life is stated.",
+            "source": "Boring 2006, pp. 92–94; Loader 1997, pp. 34–35; Thiessen 2020, p. 159",
+            "basis": "read"
+          },
+          {
+            "siglum": "Mark 3:28",
+            "short": "Mk 3:28",
+            "name": "Plural “sons of men” for humanity in general",
+            "date": "c. 70 CE",
+            "year": 70,
+            "milieu": "One chapter after 2:28",
+            "tone": "christ",
+            "attests": "Jesus speaks of forgiveness for τοῖς υἱοῖς τῶν ἀνθρώπων (“the children of humanity”). The warning in 3:29 qualifies the promise.",
+            "note": "This is an actual contrast in usage. A plural here cannot by itself rule out a generic singular elsewhere.",
+            "source": "Boring 2006, p. 91; Focant 2012, pp. 113–14",
+            "basis": "read"
+          },
+          {
+            "siglum": "Mark 12:35–37 & 14:61–62",
+            "short": "Mk 12 / 14",
+            "name": "David’s “Lord” (Ps 110) and Messiah // Son of Man",
+            "date": "c. 70 CE",
+            "year": 70,
+            "milieu": "Jerusalem climax",
+            "tone": "christ",
+            "attests": "12:35–37 pairs David, Messiah, and “Lord” (exceeding David); 14:61–62 joins “Are you the Messiah?” with “you will see the Son of Man.”",
+            "note": "Invites a retrospective messianic rereading of chapter 2 while showing Jesus’ lordship transcends simple Davidic replication.",
+            "source": "Yarbro Collins 2007, pp. 203–5; Cho 2017, pp. 121–24; Marcus 2009, pp. 849–50",
+            "basis": "read"
+          },
+          {
+            "siglum": "Zero νόμος & Mark 15:42–16:1",
+            "short": "No νόμος",
+            "name": "Lexical profile and continuing Sabbath observance",
+            "date": "c. 70 CE",
+            "year": 70,
+            "milieu": "Whole Gospel",
+            "tone": "none",
+            "attests": "Mark never uses the noun νόμος (“law”); women wait until Sabbath ends to buy spices (16:1).",
+            "note": "These observations leave open both Mark’s attitude to Gentile practice and the question of Pauline influence.",
+            "source": "Van Maaren 2019, pp. 301–4; Van Maaren 2024, pp. 54–57",
+            "basis": "read"
+          }
+        ]
+      },
+      {
+        "id": "reception",
+        "tone": "anthro",
+        "title": "Synoptic, textual & later reception",
+        "summary": "How Matthew, Luke, manuscripts, rabbis, and church fathers handled the hinge.",
+        "items": [
+          {
+            "siglum": "Matt 12:1–8 & Luke 6:1–5",
+            "short": "Matt / Luke",
+            "name": "Neither parallel contains the maxim or names Abiathar",
+            "date": "c. 80–95 CE",
+            "year": 85,
+            "milieu": "Synoptic parallels",
+            "tone": "christ",
+            "attests": "Matthew adds disciples’ hunger, Temple priests, “something greater than the Temple,” and Hos 6:6, changing ὥστε to γάρ. Luke adds rubbing/eating and drops v. 27.",
+            "note": "Markan priority is assumed here. Shared absence alone establishes neither independent deletion nor the wording of an earlier Mark. Luke retains the speech introduction of Mark 2:27.",
+            "source": "Thielman 1999, pp. 64–66, 144–45; Crossley 2020, pp. 39–42; van Kooten 2025, pp. 325–26",
+            "basis": "read"
+          },
+          {
+            "siglum": "Codex D (05) & W (032)",
+            "short": "Codex D / W",
+            "name": "Different endings in Bezae and Washingtonianus",
+            "date": "4th–5th c. CE",
+            "year": 395,
+            "milieu": "Manuscript transmission",
+            "tone": "none",
+            "attests": "D substitutes a speech formula for 2:27 through ὥστε. W retains the positive clause with creation wording and ὥστε.",
+            "note": "Distinct forms of reception, neither matching Nina Collins’s reconstructed pre-interpolation wording.",
+            "source": "Lorenz 2022, pp. 653, 766–67; Willker 2015, units 46–47",
+            "basis": "read"
+          },
+          {
+            "siglum": "Luke 6:1, 4–5 in D",
+            "short": "D in Luke",
+            "name": "The Sabbath worker and a displaced saying",
+            "date": "Around 400 CE",
+            "year": 400,
+            "milieu": "Codex Bezae",
+            "tone": "none",
+            "attests": "After 6:4, D adds a saying to a person working on the Sabbath. Knowing what he is doing brings blessing, ignorance brings condemnation as a lawbreaker. D places 6:5 after the healing in 6:10.",
+            "note": "D also has the obscure δευτεροπρώτῳ (“second-first”) at 6:1 with A and C, among others. NA28 prints ἐν σαββάτῳ with witnesses including 𝔓4, א, B and W. The variant gives no secure calendar date.",
+            "source": "NA28 Luke 6; Wolter 2016, Luke 6:5; Bock 1994, Luke 6:1",
+            "basis": "read"
+          },
+          {
+            "siglum": "Mekhilta Shabbata 1",
+            "short": "Mekhilta",
+            "name": "R. Simeon b. Menasya on Exod 31:14 (cf. b. Yoma 85b)",
+            "date": "Tannaitic attribution, later compilation",
+            "year": 260,
+            "milieu": "Tannaitic midrash",
+            "tone": "anthro",
+            "attests": "In a discussion of saving life, the Sabbath is entrusted to people. Compare the wording in b. Yoma 85b, היא מסורה בידכם (“it is entrusted to you”).",
+            "note": "The discussion concerns saving life. In b. Yoma 85b the parallel formulation is attributed to R. Jonathan b. Joseph. Direction of influence remains uncertain.",
+            "source": "Yoma 85b; Nina Collins 2014, pp. 82–88; Levenson 2024, p. 248 nn. 73–78",
+            "basis": "read"
+          },
+          {
+            "siglum": "b. Menaḥot 95b–96a",
+            "short": "b. Menahot",
+            "name": "Babylonian Talmud on David’s arrival at Nob",
+            "date": "5th–6th c. CE",
+            "year": 500,
+            "milieu": "Amoraic Talmud",
+            "tone": "none",
+            "attests": "95b debates the timing of the baking and challenges the assumption that David arrived during it. The explanation crossing into 96a invokes dangerous hunger to justify giving him even newly consecrated bread.",
+            "note": "This later inference illustrates how readers filled the gap in Samuel. It cannot establish a first-century consensus.",
+            "source": "Menaḥot 95b–96a",
+            "basis": "read"
+          },
+          {
+            "siglum": "Chrysostom, Hom. 39.3",
+            "short": "Chrysostom",
+            "name": "John Chrysostom, Homilies on Matthew 39.3",
+            "date": "c. 390 CE",
+            "year": 390,
+            "milieu": "Early patristic exegesis",
+            "tone": "both",
+            "attests": "Explicitly cites Mark 2:27 as Mark’s wording and recognizes both Jesus’ personal authority as Lord of the Sabbath and the maxim’s application to common humanity.",
+            "note": "Chrysostom distinguishes Jesus’ personal claim in Matthew from the human scope of the maxim in Mark.",
+            "source": "Chrysostom, Hom. Matt. 39.3",
+            "basis": "read"
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "A gift can have binding conditions. Exodus 16 puts both together. The early evidence here supplies no clear analogy for unrestricted personal discretion over Sabbath law.",
+      "Comparing Mark 2:25–26 directly against 1 Sam 21:2–7 and 22:9–10 isolates Mark’s most revealing scriptural move: turning the priest’s gift to a solitary fugitive into David’s provision for “those with him.”",
+      "Inside Mark itself, three adjacent controls — 2:10 (personal authority of the Son of Man), 3:1–6 (Sabbath healing), and 3:28 (plural “sons of men” for humanity) — press heavily toward a personal referent in 2:28.",
+      "D and W differ in Mark. The rabbinic sayings also differ in wording and attribution. Similarity alone cannot date an insertion."
+    ]
+  },
+  "models": {
+    "intro": "A asks whether the saying remains generic in Mark. B proposes a change in meaning. C and D disagree about the role of David. E asks how the text took shape. These questions overlap, so a scholar may illuminate more than one model.",
+    "items": [
+      {
+        "id": "A",
+        "title": "Generic / Anthropological (Aramaic → Mark)",
+        "short": "A generic expression for a human being, possibly Aramaic bar ʾĕnāšā, includes Jesus among those who may judge how to keep the Sabbath. The scope could be all people or Israel in particular.",
+        "stemma": {
+          "nodes": [
+            {
+              "id": "j",
+              "label": "Jesus in Aramaic: bar enasha (generic)",
+              "date": "c. 30 CE",
+              "reading": "anthro"
+            },
+            {
+              "id": "m",
+              "label": "Mark 2:27–28: Greek parallelism",
+              "date": "c. 70 CE",
+              "reading": "anthro"
+            },
+            {
+              "id": "ml",
+              "label": "Parallels lack v. 27",
+              "date": "c. 80–95 CE",
+              "reading": "christ"
+            }
+          ],
+          "edges": [
+            [
+              "j",
+              "m"
+            ],
+            [
+              "m",
+              "ml"
+            ]
+          ]
+        },
+        "explains": [
+          "Keeps humanity as the subject on both sides of ὥστε. One still needs a premise connecting benefit with authority.",
+          "Explains why losing the maxim in the parallels makes a personal reading easier.",
+          "Allows the disciples themselves to exercise judgment in a case of need."
+        ],
+        "costs": [
+          "Collides with Mark 3:28, where Mark uses the plural τοῖς υἱοῖς τῶν ἀνθρώπων when referring to humanity in general.",
+          "Lacks any first-century Jewish parallel granting humanity as such “lordship” over the Sabbath (Boring, J. J. Collins, N. Collins).",
+          "Struggles to explain why Greek translators rendered a generic idiom with wooden ὁ υἱὸς τοῦ ἀνθρώπου instead of ὁ ἄνθρωπος (Kreplin) and why v. 28 echoes 2:10."
+        ],
+        "holders": [
+          {
+            "year": 2011,
+            "name": "Maurice Casey",
+            "basis": "read",
+            "note": "Reconstructs Aramaic behind the saying and infers gleaning. The historical proposal need not determine Mark’s Greek.",
+            "bib": "Casey 2011"
+          },
+          {
+            "year": 2010,
+            "name": "James G. Crossley",
+            "basis": "read",
+            "note": "Considers parallelism inclusive of Jesus. Matthew gives Jesus greater prominence.",
+            "bib": "Crossley 2010"
+          },
+          {
+            "year": 2015,
+            "name": "André LaCocque",
+            "basis": "read",
+            "note": "Generic reading on p. 44 (alongside greater-than-David on p. 133)",
+            "bib": "LaCocque 2015"
+          },
+          {
+            "year": 2025,
+            "name": "Gleb Yastrebov",
+            "basis": "reported",
+            "note": "Lecture 5a tentatively includes Jesus and humanity.",
+            "bib": "Yastrebov"
+          }
+        ],
+        "note": "Anthropological ≠ humanitarian: claiming human authority over the Sabbath (Ps 8 dominion) is a stronger claim than prioritizing hunger over ritual."
+      },
+      {
+        "id": "B",
+        "title": "Two-Stage Shift (Pre-Markan → Markan)",
+        "short": "An earlier saying may have spoken about people generally or included the speaker indirectly. After 2:10 Mark’s readers hear a claim about Jesus. A double meaning within Mark is also possible without an earlier stage.",
+        "stemma": {
+          "nodes": [
+            {
+              "id": "j",
+              "label": "Pre-Markan: Ps 8 idiom / “a man like me”",
+              "date": "30–60 CE",
+              "reading": "anthro"
+            },
+            {
+              "id": "m",
+              "label": "Mark 2:27–28: reframed after 2:10",
+              "date": "c. 70 CE",
+              "reading": "both"
+            },
+            {
+              "id": "ml",
+              "label": "Parallels foreground lordship",
+              "date": "c. 80–95 CE",
+              "reading": "christ"
+            }
+          ],
+          "edges": [
+            [
+              "j",
+              "m"
+            ],
+            [
+              "m",
+              "ml"
+            ]
+          ]
+        },
+        "explains": [
+          "Honors both the verbal parallelism inside vv. 27–28 and the narrative pull of 2:10 and 3:28 inside Mark’s finished Gospel.",
+          "Explains how a non-titular self-reference (“a man like me”) naturally evolved into a christological title in early retelling (Dunn).",
+          "Takes seriously the two levels Yarbro Collins finds in the text, although her riddle can also work in a single composition."
+        ],
+        "costs": [
+          "A generic earlier saying still needs a bridge from benefit to authority. Indirect self-reference faces a different problem of translation.",
+          "Requires reconstructing an unattested earlier stage whose exact Aramaic wording remains disputed (Casey faults Dunn’s Aramaic; Kreplin notes the Greek translation puzzle).",
+          "If the sayings circulated separately, the proposed original parallelism may itself be a result of combination."
+        ],
+        "holders": [
+          {
+            "year": 2013,
+            "name": "James D. G. Dunn",
+            "basis": "read",
+            "note": "Explores a generic or self-referential earlier saying and favors a personal reading in Mark.",
+            "bib": "Dunn 2013"
+          }
+        ],
+        "note": "Preserves the core discipline of tradition vs. redaction without pretending Mark’s final text means the same thing as an isolated proverb."
+      },
+      {
+        "id": "C",
+        "title": "Personal authority without royal typology",
+        "short": "David illustrates an exception or an analogy of need. Jesus’ authority as Son of Man, already exercised in 2:10, explains his ruling. No inherited royal privilege is required.",
+        "stemma": {
+          "nodes": [
+            {
+              "id": "src",
+              "label": "Inherited dispute + creation maxim",
+              "date": "pre-70 CE",
+              "reading": "none"
+            },
+            {
+              "id": "m",
+              "label": "Mark: 3-tier escalation to Son of Man",
+              "date": "c. 70 CE",
+              "reading": "christ"
+            },
+            {
+              "id": "s",
+              "label": "Mark 3:1–6: saving life within Torah",
+              "date": "c. 70 CE",
+              "reading": "christ"
+            }
+          ],
+          "edges": [
+            [
+              "src",
+              "m"
+            ],
+            [
+              "m",
+              "s"
+            ]
+          ]
+        },
+        "explains": [
+          "Avoids the post-Enlightenment anachronism of turning Sabbath into individual human discretion (Boring p. 91).",
+          "Respects Kingsbury’s observation that Mark never equates “Son of Man” with “Messiah” or “Son of David” in chapter 2.",
+          "Fits “Mark within Judaism” (Van Maaren): Jesus acts as authoritative teacher interpreting Sabbath exceptions without abrogating Torah."
+        ],
+        "costs": [
+          "Underexplains why Mark specifically selects David, highlights “those with him” twice, and shifts the giver of bread from the priest to David.",
+          "Leaves the inferential connective ὥστε (“therefore”) loose between v. 27’s universal statement and v. 28’s exclusive claim.",
+          "A reading of the final narrative alone leaves open how the sayings came together."
+        ],
+        "holders": [
+          {
+            "year": 1983,
+            "name": "Jack Dean Kingsbury",
+            "basis": "read",
+            "note": "Cryptic self-designation (“this man”) asserting divine authority without breaking the Messianic Secret",
+            "bib": "Kingsbury 1983"
+          },
+          {
+            "year": 2006,
+            "name": "M. Eugene Boring",
+            "basis": "read",
+            "note": "Rejects both “post-Enlightenment humanist” reading and Davidic typology (cf. 12:35–37)",
+            "bib": "Boring 2006"
+          },
+          {
+            "year": 2019,
+            "name": "John R. Van Maaren",
+            "basis": "read",
+            "note": "Personal teacher authority (cf. 1:22, 2:10) resolving exceptions within continuing Torah observance",
+            "bib": "Van Maaren 2019"
+          },
+          {
+            "year": 2011,
+            "name": "Mary Ann Beavis",
+            "basis": "read",
+            "note": "Need explains the analogy. Verse 28 may address the audience directly.",
+            "bib": "Beavis 2011"
+          }
+        ],
+        "note": "A claim about Jesus’ authority can stand even where the comparison with David turns on need."
+      },
+      {
+        "id": "D",
+        "title": "Davidic-Messianic / Royal Authority",
+        "short": "David’s standing as anointed leader acting for “those with him” (1 Sam 21–22; 11QTª 57–58; Lev 24:8–9) supplies the middle term for ὥστε: Jesus as David’s heir and Lord (Mark 12:35–37) exercises sovereign authority over holy institutions.",
+        "stemma": {
+          "nodes": [
+            {
+              "id": "ot",
+              "label": "1 Sam 21–22 + Lev 24 + Dan 7 / Ps 110",
+              "date": "OT / 2nd T.",
+              "reading": "christ"
+            },
+            {
+              "id": "m",
+              "label": "Mark 2:25–28: David’s heir = Lord of Sabbath",
+              "date": "c. 70 CE",
+              "reading": "christ"
+            },
+            {
+              "id": "mk12",
+              "label": "Test against 12:35–37 and 14:61–62",
+              "date": "rereading",
+              "reading": "christ"
+            }
+          ],
+          "edges": [
+            [
+              "ot",
+              "m"
+            ],
+            [
+              "m",
+              "mk12"
+            ]
+          ]
+        },
+        "explains": [
+          "Accounts for why David (not an ordinary hungry Israelite) is chosen, why “those with him” is stressed twice, and why David replaces the priest as giver.",
+          "Shows how a messianic override or sovereign ruling over holy things (bread and day) is intelligible inside Jewish categories (Boyarin, Levenson, Botner).",
+          "Connects Mark 2 directly to Mark 12:35–37 (what David did vs. what David said; Messiah as David’s Lord)."
+        ],
+        "costs": [
+          "In 1 Sam 21–22 neither the narrator nor Ahimelech cites royal anointing as a legal exemption from Leviticus (Ahimelech cites loyalty in Saul’s house).",
+          "In Mark 2 Jesus never hands grain to the disciples (they pluck it themselves), and Mark never names Jesus king or Messiah in the pericope.",
+          "Boring argues Mark is explicitly cautious about Davidic Christology (12:35–37), though defenders read 12:35–37 as Jesus exceeding David rather than denying descent."
+        ],
+        "holders": [
+          {
+            "year": 2002,
+            "name": "R. T. France",
+            "basis": "read",
+            "note": "Greater successor to David exercising domain authority",
+            "bib": "France 2002"
+          },
+          {
+            "year": 2011,
+            "name": "Craig A. Evans",
+            "basis": "read",
+            "note": "Suggests an analogy between recipients of promised kingship, David and the figure of Dan 7.",
+            "bib": "Evans 2011"
+          },
+          {
+            "year": 2017,
+            "name": "Max Botner",
+            "basis": "read",
+            "note": "Compares David’s retinue and the royal rules in the Temple Scroll.",
+            "bib": "Botner 2017"
+          },
+          {
+            "year": 2017,
+            "name": "Bernardo Cho",
+            "basis": "read",
+            "note": "Mark 2:28 prompts a retrospective royal rereading of David",
+            "bib": "Cho 2017"
+          },
+          {
+            "year": 2024,
+            "name": "Jon D. Levenson",
+            "basis": "read",
+            "note": "Shared holiness of bread and day adjudicated by David’s heir",
+            "bib": "Levenson 2024"
+          },
+          {
+            "year": 2000,
+            "name": "Joel Marcus",
+            "basis": "read",
+            "note": "David as prototype of the Messiah, identified with the Danielic Son of Man in Mark.",
+            "bib": "Marcus 2000"
+          }
+        ],
+        "note": "Strongest on rereading the Gospel as a whole; weakest if pressed as an explicit legal immunity already stated in 1 Samuel 21."
+      },
+      {
+        "id": "E",
+        "title": "Composition and a proposed later insertion",
+        "short": "E1 asks whether Mark or earlier tradents joined separate materials. E2 asks whether a scribe added v. 27 after Mark. These hypotheses require different evidence.",
+        "stemma": {
+          "nodes": [
+            {
+              "id": "src",
+              "label": "Different accounts of the text",
+              "reading": "none"
+            },
+            {
+              "id": "join",
+              "label": "E1 · Sayings joined by Mark or earlier",
+              "reading": "both"
+            },
+            {
+              "id": "insert",
+              "label": "E2 · Maxim added after Mark",
+              "reading": "anthro"
+            }
+          ],
+          "edges": [
+            [
+              "src",
+              "join"
+            ],
+            [
+              "src",
+              "insert"
+            ]
+          ]
+        },
+        "explains": [
+          "E1 explains the renewed speech introduction and changes of subject.",
+          "E2 could explain why both parallels lack the maxim, if it was absent in their source.",
+          "Nina Collins reconstructs a Hebrew argument from mortal danger, then a Greek christological reading and finally an inserted maxim."
+        ],
+        "costs": [
+          "E2 needs evidence for the earlier wording. D and W both diverge from the sequence reconstructed by Nina Collins. A parallel in later rabbinic tradition cannot date a Greek addition.",
+          "The historical setting of the grainfield exchange remains disputed. Back defends an early core where Meier sees Christian composition.",
+          "Even if composite in origin, Mark’s finished text still demands an account of how its final reader holds vv. 25–28 together."
+        ],
+        "holders": [
+          {
+            "year": 1989,
+            "name": "E. P. Sanders & M. Davies",
+            "basis": "read",
+            "note": "Discuss an earlier, shorter Mark as a possible explanation of shared omissions.",
+            "bib": "Sanders & Davies 1989"
+          },
+          {
+            "year": 1990,
+            "name": "Heikki Sariola",
+            "basis": "reported",
+            "note": "Mark created v. 28; vv. 25b–26 formed the earlier reply (cited by Meier & Loader)",
+            "bib": "Sariola 1990"
+          },
+          {
+            "year": 2009,
+            "name": "John P. Meier",
+            "basis": "read",
+            "note": "Three strata: Christian vv. 23–26, possibly authentic v. 27, Christian/Markan trump card v. 28",
+            "bib": "Meier 2009"
+          },
+          {
+            "year": 2011,
+            "name": "Sven-Olav Back",
+            "basis": "read",
+            "note": "Defends an early dispute and maxim. Distinguishes the concluding lordship claim.",
+            "bib": "Back 2011"
+          },
+          {
+            "year": 2014,
+            "name": "Nina L. Collins",
+            "basis": "read",
+            "note": "Non-historical Pharisaic starvation argument; v. 27 interpolated after R. Simeon b. Menasya",
+            "bib": "Nina Collins 2014"
+          },
+          {
+            "year": 1997,
+            "name": "William R. G. Loader",
+            "basis": "read",
+            "note": "Explores an earlier anecdote and later expansion while reading the conclusion across the whole scene.",
+            "bib": "Loader 1997"
+          }
+        ],
+        "note": "The trace distinguishes E1 from E2 in the row judgments. An argument for a literary join gives no date for a manuscript change."
+      }
+    ]
+  },
+  "arguments": {
+    "intro": "Each row tests a claim. Support means the evidence helps explain a feature of that reading. Strain identifies an extra assumption or a counterexample. Neutral includes evidence that fits several readings equally well. Rows overlap and carry different weights. The totals are a reading guide, not odds.",
+    "groups": [
+      {
+        "id": "hinge",
+        "title": "The hinge (verses 27–28)",
+        "question": "How does “the Son of Man is lord even of the Sabbath” follow from “the Sabbath was made for the human being”?",
+        "items": [
+          {
+            "id": "1.1",
+            "title": "Synonymous parallelism (ἄνθρωπος // ὁ υἱὸς τοῦ ἀνθρώπου)",
+            "claim": "Does the repetition of “human” carry the same referent across the two sayings?",
+            "favours": "anthro",
+            "bearsOn": {
+              "A": "supports",
+              "B": "supports",
+              "C": "strains",
+              "D": "strains",
+              "E": "neutral"
+            },
+            "pro": [
+              {
+                "text": "Psalm 8:4, Num 23:19 and Job 25:6 pair human terms in parallel lines. The analogy makes an inclusive reading possible.",
+                "ref": "Dunn 2013, pp. 21–22",
+                "basis": "read"
+              },
+              {
+                "text": "In Aramaic, bar (e)nash(a) can express a general truth that includes the speaker as one instance.",
+                "ref": "Casey 2011, pp. 1360–68; Crossley 2020, pp. 39–42",
+                "basis": "read"
+              }
+            ],
+            "contra": [
+              {
+                "text": "The same singular expression in 2:10 has already connected the Son of Man with Jesus’ healing of the paralytic.",
+                "ref": "Dunn 2013, p. 21; Boring 2006, p. 91",
+                "basis": "read"
+              },
+              {
+                "text": "Grammatical parallelism does not prove semantic identity when a narrator exploits wordplay to pivot from humanity to its representative.",
+                "ref": "Yarbro Collins 2007, pp. 203–5",
+                "basis": "read"
+              }
+            ],
+            "status": "The strongest argument for an anthropological pre-Markan saying (A, B), but insufficient on its own to override Mark’s narrative context.",
+            "rejoinder": [
+              {
+                "text": "Vermes distinguishes the possible generic force of an isolated proverb from indirect self-reference in the Gospel setting.",
+                "ref": "Vermes 1973, pp. 180–81",
+                "basis": "read"
+              }
+            ]
+          },
+          {
+            "id": "1.2",
+            "title": "What does ὥστε (“so then”) conclude?",
+            "claim": "Does the inferential conjunction draw a syllogism from v. 27 alone, or cap the entire pericope including David?",
+            "favours": "anthro",
+            "bearsOn": {
+              "A": "supports",
+              "B": "supports",
+              "C": "strains",
+              "D": "strains",
+              "E": "neutral"
+            },
+            "pro": [
+              {
+                "text": "A local inference keeps the beneficiary in view. Allen proposes that a generic expression was misunderstood in translation.",
+                "ref": "Allen 1907, Matt 12:8",
+                "basis": "read"
+              },
+              {
+                "text": "Donahue and Harrington take ὥστε to sum up the whole story. Holy bread and holy time both serve human needs. That reading can connect David to Jesus without invoking royal immunity.",
+                "ref": "Donahue & Harrington 2002, Mark 2:27–28; Loader 1997, pp. 34–35",
+                "basis": "read"
+              }
+            ],
+            "contra": [
+              {
+                "text": "Even if v. 27 is the immediate premise, being the beneficiary of a divine gift does not logically confer sovereignty over it (Exod 16:29 calls Sabbath a gift yet forbids gathering).",
+                "ref": "Boring 2006, p. 91",
+                "basis": "read"
+              },
+              {
+                "text": "A personal reading also needs a premise. For Hooker Jesus represents obedient Israel. France connects representation with authority greater than David’s.",
+                "ref": "Hooker 1991, Mark 2:28; France 2002, Mark 2:28",
+                "basis": "read"
+              }
+            ],
+            "status": "The adjacent premise concerns humanity. Both personal readings must explain the move to one person. The conjunction alone cannot settle how much of the story it gathers up. The local transition favors A and the proposed generic stage of B."
+          },
+          {
+            "id": "1.3",
+            "title": "Mark 3:28 uses the plural for humanity",
+            "claim": "The plural in 3:28 supplies a nearby example of a general reference. How much does that tell us about the singular?",
+            "favours": "christ",
+            "bearsOn": {
+              "A": "strains",
+              "B": "supports",
+              "C": "supports",
+              "D": "supports",
+              "E": "neutral"
+            },
+            "pro": [
+              {
+                "text": "There are 14 singular uses in 13 Markan verses, counting 14:21 twice. Setting aside the disputed 2:28, the other uses build an association with Jesus. In 3:28 the general reference is plural.",
+                "ref": "Boring 2006, p. 91; Focant 2012, pp. 113–14; OpenGNT",
+                "basis": "read"
+              }
+            ],
+            "contra": [
+              {
+                "text": "This controls Mark’s Greek redaction, not necessarily an earlier Aramaic saying where singular bar nasha was idiomatic.",
+                "ref": "Dunn 2013, p. 22 n. 12",
+                "basis": "read"
+              }
+            ],
+            "status": "This weighs against A in the finished Gospel. It supports the personal element shared by B, C and D, without deciding between them."
+          },
+          {
+            "id": "1.4",
+            "title": "Psalm 8:4–8 — dominion over creatures or over Torah?",
+            "claim": "Psalm 8 pairs man // son of man and moves straight to dominion over creation, supplying a possible bridge — and a sharp limit.",
+            "favours": "anthro",
+            "bearsOn": {
+              "A": "supports",
+              "B": "supports",
+              "C": "neutral",
+              "D": "neutral",
+              "E": "neutral"
+            },
+            "pro": [
+              {
+                "text": "Psalm 8 moves from “man // son of man” directly to divinely delegated rule over God’s works (Dunn, Yarbro Collins, Dochhorn) — richer than mere humanitarian compassion.",
+                "ref": "Dunn 2013, pp. 21–22; Yarbro Collins 2007, pp. 203–5; Dochhorn 2014; Hooker 2015",
+                "basis": "review"
+              },
+              {
+                "text": "Owen suggests that the added article in 1QS XI.20 may individualize the expression. A definite form can also refer to a class.",
+                "ref": "Owen 2013, p. 121 n. 23",
+                "basis": "read"
+              }
+            ],
+            "contra": [
+              {
+                "text": "Psalm 8 explicitly enumerates living creatures (flocks, herds, beasts, birds, fish) under human dominion — never a divine Decalogue commandment.",
+                "ref": "Psalm 8; Boring 2006, p. 91",
+                "basis": "read"
+              },
+              {
+                "text": "Jumping from Qumran’s supralinear letter to a full historical-Jesus fusion of Dan 7 + Ps 8 + Isa 53 outruns the evidence.",
+                "ref": "Owen 2013, p. 120 n. 20; Dunn 2013, pp. 33–34",
+                "basis": "read"
+              }
+            ],
+            "status": "The echo gives A and the proposed early stage of B a vocabulary for human rule. Its scope falls short of a warrant to set aside a command. An Adamic analogy need not be Davidic."
+          },
+          {
+            "id": "1.5",
+            "title": "Why this Greek expression?",
+            "claim": "Why use the full expression ὁ υἱὸς τοῦ ἀνθρώπου where a simpler noun or pronoun might serve?",
+            "favours": "christ",
+            "bearsOn": {
+              "A": "strains",
+              "B": "strains",
+              "C": "supports",
+              "D": "supports",
+              "E": "neutral"
+            },
+            "pro": [
+              {
+                "text": "Kreplin asks why translators would consistently choose this unusual expression for an ordinary reference to a person or to the speaker.",
+                "ref": "Kreplin 2011, pp. 2482–84",
+                "basis": "read"
+              },
+              {
+                "text": "Even if the idiom functioned pragmatically as first-person reference, the actions predicated of the speaker (forgiving sins, ruling Sabbath) are extraordinary.",
+                "ref": "Hurtado 2003, p. 294; Yarbro Collins & J. J. Collins 2008, pp. 160–62",
+                "basis": "read"
+              }
+            ],
+            "contra": [
+              {
+                "text": "Vermes draws attention to first-person parallels. A form of self-reference can acquire a distinctive function without starting as a fixed title.",
+                "ref": "Kreplin 2011, p. 2484; Vermes 2013, pp. 16–17; Dunn 2013, p. 33",
+                "basis": "read"
+              }
+            ],
+            "status": "The marked expression puts pressure on A and on a direct translation of a generic saying in B. A deliberate reinterpretation during transmission could account for it. In Mark the distinctive wording suits C and D."
+          }
+        ]
+      },
+      {
+        "id": "david",
+        "title": "Why David? (1 Samuel 21–22 & Leviticus 24)",
+        "question": "What legal or typological work does the episode at Nob actually perform?",
+        "items": [
+          {
+            "id": "2.1",
+            "title": "The shift of the giver and the companions",
+            "claim": "In 1 Samuel 21–22 David arrives alone and the priest gives him the bread; Mark shifts the subject so David feeds “those with him.”",
+            "favours": "christ",
+            "bearsOn": {
+              "A": "neutral",
+              "B": "neutral",
+              "C": "strains",
+              "D": "supports",
+              "E": "neutral"
+            },
+            "pro": [
+              {
+                "text": "The two mentions of companions and the new act of distribution bring a leader and his followers into view. Marcus and France see David’s identity as essential.",
+                "ref": "Botner 2018, pp. 494–96; Marcus 2000, pp. 244–46; France 2002, Mark 2:25–28",
+                "basis": "read"
+              },
+              {
+                "text": "1 Sam 22:9–10 repeats that the priest was the giver, confirming that shifting agency to David is a distinctive Markan (or pre-Markan) move.",
+                "ref": "Samuel",
+                "basis": "read"
+              }
+            ],
+            "contra": [
+              {
+                "text": "Jesus never hands grain to the disciples in Mark 2:23 (they pluck it themselves), and “Simon and those with him” in Mark 1:36 shows the phrase alone is not exclusively royal.",
+                "ref": "OpenGNT, Mark 1:36 and 2:23; Boring 2006, p. 91",
+                "basis": "read"
+              }
+            ],
+            "status": "The emphasis favors D and puts some pressure on a need-only analogy in C. The narrative parallel survives even if royal office is left open."
+          },
+          {
+            "id": "2.2",
+            "title": "Mark’s silence on the disciples’ hunger (snack vs. deprivation vs. Sabbath joy)",
+            "claim": "Mark explicitly notes David’s hunger (v. 25) but never states that Jesus’ disciples were hungry or ate.",
+            "favours": "open",
+            "bearsOn": {
+              "A": "neutral",
+              "B": "neutral",
+              "C": "neutral",
+              "D": "neutral",
+              "E": "strains"
+            },
+            "pro": [
+              {
+                "text": "A handful of raw grain looks like a snack rather than mortal danger; Mark’s silence undermines humanitarian rescue readings.",
+                "ref": "Sanders 1993, pp. 214–15; Boring 2006, p. 91; Meier 2009, pp. 276–78; Van Maaren 2019, p. 302 n. 278",
+                "basis": "read"
+              }
+            ],
+            "contra": [
+              {
+                "text": "Itinerant messengers dependent on hospitality experienced real food deprivation (cf. Mark 6:8 and “daily bread”), making hunger historically plausible even when left implicit.",
+                "ref": "Allison 2005, pp. 160–63",
+                "basis": "read"
+              },
+              {
+                "text": "Involuntary hunger also conflicts with the joy and delight required on the Sabbath (Isa 58:13) — a middle ground between mortal peril and convenience.",
+                "ref": "Doering 2015, p. 40 n. 27; Oliver 2022, p. 18",
+                "basis": "read"
+              }
+            ],
+            "status": "The gap matters most for accounts requiring imminent starvation, including the reconstruction in E2. Ordinary hunger is plausible. Silence about it cannot establish a royal exemption."
+          },
+          {
+            "id": "2.3",
+            "title": "What does Ahimelech defend in 1 Samuel 22:10–19?",
+            "claim": "Reading one chapter further in Samuel tests whether David’s status actually mattered.",
+            "favours": "open",
+            "bearsOn": {
+              "A": "neutral",
+              "B": "neutral",
+              "C": "supports",
+              "D": "strains",
+              "E": "neutral"
+            },
+            "pro": [
+              {
+                "text": "Ahimelech answers a charge of political conspiracy, not a Levitical halakhic indictment; he never claims royal anointing grants exemption from Torah.",
+                "ref": "Samuel, 1 Sam 21–22",
+                "basis": "read"
+              }
+            ],
+            "contra": [
+              {
+                "text": "When Saul charges Ahimelech with treason for feeding David, Ahimelech explicitly invokes David’s exceptional standing, kinship, and honor in Saul’s household (22:14–15).",
+                "ref": "Samuel, 1 Sam 22:13–15",
+                "basis": "read"
+              },
+              {
+                "text": "The aftermath is violent in both stories. The analogy is limited. Saul orders a massacre, while Mark 3:6 describes a plot after a healing.",
+                "ref": "Samuel, 1 Sam 22:16–19; OpenGNT, Mark 3:6",
+                "basis": "read"
+              }
+            ],
+            "status": "The defense explains trust in David as Saul’s servant. D needs a further inference from standing at court to authority over sacred things. C can use the example without that inference."
+          },
+          {
+            "id": "2.4",
+            "title": "Leviticus 24:5–9: cultic hierarchy or shared holiness?",
+            "claim": "Since 1 Samuel 21 never mentions the Sabbath, how does eating priestly bread answer a Sabbath charge?",
+            "favours": "open",
+            "bearsOn": {
+              "A": "neutral",
+              "B": "neutral",
+              "C": "neutral",
+              "D": "neutral",
+              "E": "neutral"
+            },
+            "pro": [
+              {
+                "text": "Thiessen reconstructs a chain from the adjacent rules in Lev 24:8–9. If need takes priority over a cultic restriction and cultic service takes priority over rest, need can take priority over rest. Matthew 12:5 states only the priestly example.",
+                "ref": "Thiessen 2020, pp. 158–60",
+                "basis": "read"
+              },
+              {
+                "text": "Both the bread and the Sabbath are holy; the analogy turns on who has authority to determine how holy institutions serve those they benefit (cf. David’s Sabbath songs in 11Q5 XXVII).",
+                "ref": "Levenson 2024, pp. 156–57",
+                "basis": "read"
+              }
+            ],
+            "contra": [
+              {
+                "text": "A positive command to replace loaves on Sabbath is a specific authorization, not automatically a transitive scale placing all sanctuary law above all Sabbath duties.",
+                "ref": "Meier 2009, p. 276; Doering 2015, pp. 56–57",
+                "basis": "read"
+              }
+            ],
+            "status": "The cultic link makes sense of the choice of story for several readings. Neither the priority chain nor a royal prerogative is explicit in Mark."
+          },
+          {
+            "id": "2.5",
+            "title": "Can a biblical narrative establish legal precedent? (11QTª 57–58)",
+            "claim": "How far can the Temple Scroll’s adaptation of a David story illuminate the appeal to Nob?",
+            "favours": "christ",
+            "bearsOn": {
+              "A": "neutral",
+              "B": "neutral",
+              "C": "neutral",
+              "D": "supports",
+              "E": "neutral"
+            },
+            "pro": [
+              {
+                "text": "Botner argues that the Temple Scroll adapts David’s division of spoil in 1 Sam 30:21–25 for royal legislation.",
+                "ref": "Botner 2017, pp. 96–104; Botner 2018, pp. 494–96",
+                "basis": "read"
+              }
+            ],
+            "contra": [
+              {
+                "text": "1 Sam 30:25 explicitly calls David’s ruling a “statute and ordinance,” whereas Nob contains no such enactment; nor does 11QTª prove Mark himself thought in Qumran legal categories.",
+                "ref": "Samuel, 1 Sam 30:25; Botner 2018, pp. 494–96",
+                "basis": "read"
+              }
+            ],
+            "status": "This gives D an analogy for royal precedent. It has little bearing on when Mark’s material was assembled."
+          },
+          {
+            "id": "2.6",
+            "title": "“In the time of Abiathar the high priest”",
+            "claim": "Ahimelech, not his son Abiathar, was priest at Nob (1 Sam 21:1). Does this point to ignorance, oral spontaneity, or literary craft?",
+            "favours": "open",
+            "bearsOn": {
+              "A": "neutral",
+              "B": "neutral",
+              "C": "neutral",
+              "D": "neutral",
+              "E": "neutral"
+            },
+            "pro": [
+              {
+                "text": "Meier and Nina Collins count discrepancies with Samuel among the difficulties with taking the account as direct historical recollection.",
+                "ref": "Meier 2009, pp. 276–78; Nina Collins 2014, pp. 76–79",
+                "basis": "read"
+              }
+            ],
+            "contra": [
+              {
+                "text": "Evans asks why a writer constructing a proof from Scripture would introduce this difficulty. Both parallels avoid the name.",
+                "ref": "Evans 2011, p. 1227 n. 25",
+                "basis": "read"
+              },
+              {
+                "text": "Casey proposes a broader Aramaic dating formula. A literary reading can also ask what the later association of Abiathar with David contributes (1 Sam 22:20–23, 23:6).",
+                "ref": "Casey 2011, p. 1364; Marcus 2000, pp. 241–42; Bowes 2022",
+                "basis": "read"
+              }
+            ],
+            "status": "Cuts in opposite directions on historicity and leaves the core logic of vv. 25–28 intact either way."
+          }
+        ]
+      },
+      {
+        "id": "narrative",
+        "title": "Mark’s own narrative and Torah",
+        "question": "How do Mark 2:10, 3:1–6, 12:35–37, and Mark’s wider treatment of the Law constrain our reading?",
+        "items": [
+          {
+            "id": "3.1",
+            "title": "Paired with Mark 2:10 and the controversy cycle (2:1–3:6)",
+            "claim": "Mark 2:10 and 2:28 both connect the Son of Man with authority under challenge.",
+            "favours": "christ",
+            "bearsOn": {
+              "A": "strains",
+              "B": "supports",
+              "C": "supports",
+              "D": "supports",
+              "E": "neutral"
+            },
+            "pro": [
+              {
+                "text": "Donahue and Harrington pair the forgiveness stories with the Sabbath stories. Each pair has a Son of Man saying. The “even” or “also” in 2:28 can reinforce the connection.",
+                "ref": "Donahue & Harrington 2002, Mark 2:23–28; Marcus 2000, pp. 244–46; Dunn 2013, pp. 19–22",
+                "basis": "read"
+              },
+              {
+                "text": "Williams proposes a jubilee background for the authority to forgive in 2:10. Extending that argument to Sabbath lordship would be a further interpretive step.",
+                "ref": "Williams 2023, pp. 134–36",
+                "basis": "read"
+              }
+            ],
+            "contra": [
+              {
+                "text": "The pattern could belong to a collection Mark inherited. It tells us less about the sense of an earlier isolated saying.",
+                "ref": "Dunn 2013, p. 21 n. 8; Dewey 1973, pp. 394–99",
+                "basis": "read"
+              }
+            ],
+            "status": "One of the strongest anchors for a personal referent at Mark’s level (B, C, D) and a severe strain on pure Model A."
+          },
+          {
+            "id": "3.2",
+            "title": "Mark 3:1–6 stretches “saving life” beyond 1 Maccabees 2 and 4Q265",
+            "claim": "Immediately after 2:28, Jesus heals a non-life-threatening withered hand on the Sabbath while framing the choice as “saving life or killing.”",
+            "favours": "christ",
+            "bearsOn": {
+              "A": "neutral",
+              "B": "neutral",
+              "C": "supports",
+              "D": "neutral",
+              "E": "neutral"
+            },
+            "pro": [
+              {
+                "text": "The cases of self-defense in 1 Macc 2 and rescue in 4Q265 involve immediate danger. Neither source addresses a healing like this one.",
+                "ref": "Boring 2006, p. 94; Doering 2015, p. 45",
+                "basis": "read"
+              },
+              {
+                "text": "Jesus still asks “Is it lawful (ἔξεστιν)?” — exercising sovereign authority to interpret Sabbath’s life-giving purpose rather than abolishing the day (while his opponents plot death).",
+                "ref": "Loader 1997, pp. 34–35; Thiessen 2020, p. 159; Tuckett 2001, p. 113",
+                "basis": "read"
+              }
+            ],
+            "contra": [
+              {
+                "text": "Jesus asks about doing good in general. His example also makes sense as an illustration of the day’s human purpose. The question itself names no royal or exclusive entitlement.",
+                "ref": "Thiessen 2020, p. 159; Back 2011, pp. 2623–25",
+                "basis": "read"
+              }
+            ],
+            "status": "The next scene illustrates the application of the maxim by Jesus. It fits C’s account of authoritative interpretation within Torah especially well. It supplies no further royal or source-critical detail."
+          },
+          {
+            "id": "3.3",
+            "title": "Mark 12:35–37 and the limits of Davidic descent",
+            "claim": "Does Mark’s later question about the Messiah as David’s Lord undercut an appeal to inherited privilege?",
+            "favours": "open",
+            "bearsOn": {
+              "A": "neutral",
+              "B": "neutral",
+              "C": "supports",
+              "D": "strains",
+              "E": "neutral"
+            },
+            "pro": [
+              {
+                "text": "Boring reads 12:35–37 as evidence that Mark is deeply cautious about Davidic Christology — arguing against importing Davidic typology into 2:25–26.",
+                "ref": "Boring 2006, p. 91",
+                "basis": "read"
+              }
+            ],
+            "contra": [
+              {
+                "text": "Mark 2 asks what David did (Son of Man = Lord of Sabbath); Mark 12 asks what David said (Messiah = David’s Lord). On rereading, Jesus’ lordship exceeds David’s rather than merely copying a king’s privilege.",
+                "ref": "Marcus 2009, pp. 849–50; Cho 2017, pp. 121–24",
+                "basis": "read"
+              }
+            ],
+            "status": "Boring’s objection presses D to explain how a question about the limits of Davidic sonship can establish Davidic privilege. C can leave the question open."
+          },
+          {
+            "id": "3.4",
+            "title": "Mark within Judaism vs. Gentile release from Sabbath",
+            "claim": "Does v. 28 release Gentile believers from Sabbath observance, or establish Jesus’ teaching authority within continuing Torah observance?",
+            "favours": "christ",
+            "bearsOn": {
+              "A": "neutral",
+              "B": "neutral",
+              "C": "supports",
+              "D": "neutral",
+              "E": "neutral"
+            },
+            "pro": [
+              {
+                "text": "Dautzenberg argues vv. 25–27 presuppose Sabbath’s validity while v. 28 suspends compulsory Sabbath observance for Gentile churches navigating the Decalogue.",
+                "ref": "Dautzenberg 1991, p. 245",
+                "basis": "read"
+              },
+              {
+                "text": "Ferguson links 3:1–6’s hardened hearts to Mark 8’s bread/leaven within a case for Pauline letter engagement.",
+                "ref": "Ferguson 2019, pp. 4, 121–22",
+                "basis": "read"
+              }
+            ],
+            "contra": [
+              {
+                "text": "Mark never uses νόμος, asks what is lawful on Sabbath in 3:4, and shows women observing Sabbath before visiting the tomb (15:42–16:1); Van Maaren reads 2:28 as personal authority within Judaism.",
+                "ref": "Van Maaren 2019, pp. 301–4; Van Maaren 2024, pp. 54–57; Loader 1997, pp. 34–35",
+                "basis": "read"
+              },
+              {
+                "text": "In a 2026 review of Van Maaren, Jamieson accepts the critique of wholesale Torah rejection while pressing Mark 7:27 and 13:9–10 on Gentile proclamation.",
+                "ref": "Jamieson 2026, pp. 192–94",
+                "basis": "read"
+              }
+            ],
+            "status": "C explicitly locates the ruling within continued observance. None of these verses directly addresses what Gentiles must do."
+          },
+          {
+            "id": "3.5",
+            "title": "Where is the king in chapter 2?",
+            "claim": "Does chapter 2 itself identify the Son of Man as David’s royal heir?",
+            "pro": [
+              {
+                "text": "The questions concern permission and need. Neither “king” nor “Messiah” occurs in this exchange. Kingsbury distinguishes the early public expression from an explicit identification of Jesus as Messiah.",
+                "ref": "OpenGNT, Mark 2:23–28; Kingsbury 1983, pp. 55, 84",
+                "basis": "read"
+              }
+            ],
+            "contra": [
+              {
+                "text": "A reader can infer a role before anyone names it. Cho reads backward from lordship to the choice of David. Marcus connects the Messiah and Son of Man through 14:61–62.",
+                "ref": "Cho 2017, pp. 121–24; Marcus 2000, pp. 244–46",
+                "basis": "read"
+              }
+            ],
+            "status": "C needs fewer unstated premises here. D works better as a retrospective reading than as an explicit legal argument.",
+            "bearsOn": {
+              "A": "neutral",
+              "B": "neutral",
+              "C": "supports",
+              "D": "strains",
+              "E": "neutral"
+            },
+            "favours": "christ"
+          }
+        ]
+      },
+      {
+        "id": "textual",
+        "title": "Textual and Synoptic controls",
+        "question": "Why do Matthew and Luke omit verse 27, and what do Codex D and W actually prove?",
+        "items": [
+          {
+            "id": "4.1",
+            "title": "Why Matthew and Luke both omit Mark 2:27",
+            "claim": "Matthew and Luke both lack the maxim, Abiathar and the inferential ὥστε. How independent are those absences?",
+            "favours": "open",
+            "bearsOn": {
+              "A": "neutral",
+              "B": "neutral",
+              "C": "neutral",
+              "D": "neutral",
+              "E": "neutral"
+            },
+            "pro": [
+              {
+                "text": "Crossley sees a sharper personal claim in Matthew, while still allowing a Jewish background of human responsibility. Culpepper suggests that the maxim could sound too permissive.",
+                "ref": "Crossley 2020, pp. 39–42; Culpepper 2021, Matt 12:8",
+                "basis": "read"
+              },
+              {
+                "text": "Harrington leaves open whether Matthew knew the maxim. Sanders and Davies discuss a shorter source. Nina Collins proposes a much later insertion.",
+                "ref": "Harrington 1991, Matt 12:1–8; Sanders & Davies 1989, pp. 73–74, 99–100; Nina Collins 2014, pp. 82–88",
+                "basis": "read"
+              }
+            ],
+            "contra": [
+              {
+                "text": "Konradt sees mercy preserving the force of Mark’s maxim. Carroll sees a comparable concern for people in Luke’s two Sabbath stories.",
+                "ref": "Konradt 2020, Matt 12:5–7; Carroll 2012, Luke 6:1–11",
+                "basis": "read"
+              },
+              {
+                "text": "If Luke used Matthew, a single change could explain both accounts. This applies van Kooten’s general argument about minor agreements to this passage.",
+                "ref": "van Kooten 2025, pp. 325–26",
+                "basis": "read"
+              }
+            ],
+            "status": "This is compatible with several histories. No tally credit follows from the absence alone. The shared speech introduction in Luke is a positive point of contact with Mark 2:27a."
+          },
+          {
+            "id": "4.2",
+            "title": "Codex Bezae (D), Codex W, and Nina Collins’s late interpolation",
+            "claim": "Collins argues v. 27 was translated from R. Simeon b. Menasya (170–200 CE) and inserted into Mark before Codex Sinaiticus.",
+            "favours": "open",
+            "bearsOn": {
+              "A": "neutral",
+              "B": "neutral",
+              "C": "neutral",
+              "D": "neutral",
+              "E": "strains"
+            },
+            "pro": [
+              {
+                "text": "Collins proposes that a translator chose ἐγένετο to render a Hebrew expression from the root מסר (“hand over”). She also appeals to the shorter reading in D and related Latin evidence.",
+                "ref": "Nina Collins 2014, pp. 80–88, 294–99",
+                "basis": "read"
+              },
+              {
+                "text": "Horbury allows that the textual evidence raises a real question about insertion.",
+                "ref": "Horbury 2016, p. 412",
+                "basis": "reported"
+              }
+            ],
+            "contra": [
+              {
+                "text": "Lorenz’s dedicated collation shows D substitutes a fresh speech formula for v. 27 + ὥστε while W preserves a shortened creation maxim — neither matches Collins’s p. 63 reconstructed text.",
+                "ref": "Lorenz 2022, pp. 653, 766–67; Willker 2015, units 46–47",
+                "basis": "read"
+              },
+              {
+                "text": "Horbury questions the dating and claims of unanimity. Grappe challenges historical premises. Balfour’s short review leaves the textual question open.",
+                "ref": "Horbury 2016, pp. 413–14; Grappe 2015, pp. 385–86; Balfour 2015, pp. 27–28",
+                "basis": "reported"
+              },
+              {
+                "text": "Levenson leaves the direction of influence open. The parallel language depends on how one understands the gift of Sabbath.",
+                "ref": "Levenson 2024, p. 248 nn. 73–78",
+                "basis": "read"
+              }
+            ],
+            "status": "Strain on E2 alone. Neither manuscript supplies the proposed earlier sequence. E1 concerns composition and stands independently."
+          },
+          {
+            "id": "4.3",
+            "title": "What is greater than the Temple?",
+            "claim": "Matthew places the priests’ innocence, a comparison with the Temple and Hosea 6:6 before the concluding “for” (γάρ).",
+            "pro": [
+              {
+                "text": "Davies and Allison take the neuter μεῖζόν in context to refer to Jesus. His followers serve one greater than the Temple. Wilson relates the authority of David’s son to his ministry as a gentle servant.",
+                "ref": "Davies & Allison 2004, pp. 192–93; Wilson 2022, Matt 12:1–14",
+                "basis": "read"
+              },
+              {
+                "text": "Nolland favors David as an interpreter of the law. France sees extraordinary authority in the lordship claim.",
+                "ref": "Nolland 2005, Matt 12:3–8; France 2007, Matt 12:8",
+                "basis": "read"
+              }
+            ],
+            "contra": [
+              {
+                "text": "Luz identifies the greater reality with mercy, while retaining Jesus as Lord. Talbert goes further and reads the son of man as the human creature whose welfare matters to God.",
+                "ref": "Luz 2001, Matt 12:6–8; Talbert 2010, Matt 12:8",
+                "basis": "read"
+              }
+            ],
+            "status": "Matthew shows that losing Mark’s maxim need not eliminate a generic reading. The parallel cannot decide Mark’s intent.",
+            "bearsOn": {
+              "A": "neutral",
+              "B": "neutral",
+              "C": "neutral",
+              "D": "neutral",
+              "E": "neutral"
+            },
+            "favours": "open"
+          },
+          {
+            "id": "4.4",
+            "title": "Where does Luke put the emphasis?",
+            "claim": "In the printed text Luke 6:5 ends with the Son of Man. In Bezae the whole saying changes position.",
+            "pro": [
+              {
+                "text": "Fitzmyer and Nolland emphasize the final position of the Son of Man. Green and Parsons draw attention to the authority Jesus exercises when answering for the disciples.",
+                "ref": "Fitzmyer 1981, Luke 6:5; Nolland 1989, Luke 6:5; Green 1997, Luke 6:1–5; Parsons 2015, Luke 6:5",
+                "basis": "read"
+              }
+            ],
+            "contra": [
+              {
+                "text": "D adds the Sabbath-worker saying after 6:4, moves 6:5 after 6:10 and has a Mark-like word order with καί. This manuscript links lordship to the healing as well as the grainfield.",
+                "ref": "NA28 Luke 6; Wolter 2016, Luke 6:5",
+                "basis": "read"
+              }
+            ],
+            "status": "Evidence for variation in reception. D’s freedom in Luke cautions against using its shorter Mark as a simple window onto Mark’s composition.",
+            "bearsOn": {
+              "A": "neutral",
+              "B": "neutral",
+              "C": "neutral",
+              "D": "neutral",
+              "E": "neutral"
+            },
+            "favours": "open"
+          },
+          {
+            "id": "4.5",
+            "title": "Who delivers the conclusion?",
+            "claim": "Quotation marks in translation decide whether v. 28 is heard as Jesus’ next words or a comment for readers.",
+            "pro": [
+              {
+                "text": "Beavis takes 2:10 and 2:28 as editorial asides. Bovon proposes successive sayings in the earlier tradition. Either reading gives a reason to consider composition in stages.",
+                "ref": "Beavis 2011, Mark 2:28; Bovon 2002, Luke 6:1–5",
+                "basis": "read"
+              }
+            ],
+            "contra": [
+              {
+                "text": "The renewed introduction precedes v. 27, and ὥστε then connects v. 28. No new speaker is named. Focant relates the conclusion back to David’s interpretation of the law.",
+                "ref": "OpenGNT, Mark 2:27–28; Focant 2012, Mark 2:28",
+                "basis": "read"
+              }
+            ],
+            "status": "A possible join supports exploring E1. Editorial address alone would not demonstrate that the maxim was inserted after Mark.",
+            "bearsOn": {
+              "A": "neutral",
+              "B": "neutral",
+              "C": "neutral",
+              "D": "neutral",
+              "E": "supports"
+            },
+            "favours": "both"
+          }
+        ]
+      },
+      {
+        "id": "plausibility",
+        "title": "Historical plausibility and anachronism",
+        "question": "Which readings make sense inside first-century Judaism — and does Mark himself reason halakhically?",
+        "items": [
+          {
+            "id": "5.1",
+            "title": "The “post-Enlightenment, humanist” anachronism test",
+            "claim": "Would any first-century Jew claim that human beings as such are “lord of the Sabbath” with freedom to dispose of a capital commandment outside mortal danger?",
+            "favours": "open",
+            "bearsOn": {
+              "A": "strains",
+              "B": "strains",
+              "C": "neutral",
+              "D": "neutral",
+              "E": "neutral"
+            },
+            "pro": [
+              {
+                "text": "Boring objects to reading unrestricted individual autonomy into the saying. Exodus 31:12–17 and Jubilees 2:25–27 show the gravity of profanation.",
+                "ref": "Boring 2006, pp. 89–91",
+                "basis": "read"
+              },
+              {
+                "text": "J. J. Collins questions the parallel for general human lordship. Nina Collins distinguishes an argument from necessity from a universal right.",
+                "ref": "J. J. Collins 2011, p. 1567; Nina Collins 2014, p. 60",
+                "basis": "read"
+              }
+            ],
+            "contra": [
+              {
+                "text": "Dunn asks whether the early saying concerned human welfare and how to observe the day. A claim about limits on work need not imply abolition.",
+                "ref": "Dunn 2013, pp. 21–22 & n. 12",
+                "basis": "read"
+              },
+              {
+                "text": "Casey’s reconstruction places the action in the context of gleaning (peah). Crossley understands the speaker as included in a broader human reference.",
+                "ref": "Casey 2011, p. 1364; Crossley 2010, pp. 29–30",
+                "basis": "read"
+              }
+            ],
+            "status": "A challenge for A and the generic branch of B, strongest against unlimited discretion. No special office follows simply from rejecting that extreme."
+          },
+          {
+            "id": "5.2",
+            "title": "Would hand-plucking count as work?",
+            "claim": "Was detaching ears of grain a petty sectarian fence, or a cross-group Jewish Sabbath prohibition?",
+            "favours": "open",
+            "bearsOn": {
+              "A": "neutral",
+              "B": "neutral",
+              "C": "neutral",
+              "D": "neutral",
+              "E": "neutral"
+            },
+            "pro": [
+              {
+                "text": "Exodus 34:21 requires rest during harvest. Philo’s prohibition on cutting plants and Doering’s comparison make the charge credible beyond one circle. Already detached produce poses a separate question.",
+                "ref": "Doering 2015, pp. 37–40; Back 2011, p. 2608",
+                "basis": "read"
+              }
+            ],
+            "contra": [
+              {
+                "text": "Deut 23:25 permits hand-plucking in a neighbor’s field. Property rights and Sabbath work are different issues. Equating a handful with harvesting still requires interpretation.",
+                "ref": "Beavis 2011, Mark 2:23–24; Davies & Allison 2004, pp. 190–91",
+                "basis": "read"
+              },
+              {
+                "text": "Aramaic ostraca show real Sabbath food deliveries in Roman Palestine, reminding us that legal texts and everyday practice did not always align.",
+                "ref": "Doering 2010, p. 569",
+                "basis": "read"
+              }
+            ],
+            "status": "The charge has a credible legal basis. Its seriousness alone tells us neither who may decide the case nor whether a violation occurred."
+          },
+          {
+            "id": "5.3",
+            "title": "Is the question legal or christological?",
+            "claim": "Does the final appeal to authority replace the legal question?",
+            "favours": "open",
+            "bearsOn": {
+              "A": "neutral",
+              "B": "neutral",
+              "C": "neutral",
+              "D": "neutral",
+              "E": "neutral"
+            },
+            "pro": [
+              {
+                "text": "Boring sees a shift toward Christology. Beavis finds the climax in a statement to the audience about Jesus.",
+                "ref": "Boring 2006, Mark 2:23–28; Beavis 2011, Mark 2:28",
+                "basis": "read"
+              }
+            ],
+            "contra": [
+              {
+                "text": "The repeated question of what is lawful in 2:24, 2:26 and 3:4 keeps the legal issue in view. Compare 6:18, 10:2 and 12:14.",
+                "ref": "Boring 2006, p. 88 n. c; Van Maaren 2019, pp. 301–4",
+                "basis": "read"
+              }
+            ],
+            "status": "The two questions coexist. The vocabulary cannot decide Mark’s ethnicity, his sources or which account of authority is best."
+          }
+        ]
+      }
+    ]
+  },
+  "positions": {
+    "intro": "The first group reads Mark. The Matthew and Luke groups classify readings of their own Gospel, so they are not votes on Mark. The center includes readings that distinguish levels or stages. The archive covers only Matthew 1–7 and 19–28 for Davies and Allison. For 12:1–8 the source here is their shorter commentary.",
+    "groups": [
+      {
+        "title": "Commentaries on Mark",
+        "items": [
+          {
+            "year": 1991,
+            "name": "Morna D. Hooker",
+            "side": "christ",
+            "basis": "read",
+            "note": "Jesus represents obedient Israel restored to dominion.",
+            "bib": "Hooker 1991"
+          },
+          {
+            "year": 2000,
+            "name": "Joel Marcus",
+            "side": "christ",
+            "basis": "read",
+            "note": "David prefigures the Messiah, identified with the Danielic Son of Man.",
+            "bib": "Marcus 2000"
+          },
+          {
+            "year": 2002,
+            "name": "R. T. France",
+            "side": "christ",
+            "basis": "read",
+            "note": "Greater successor to David exercising domain lordship",
+            "bib": "France 2002"
+          },
+          {
+            "year": 2006,
+            "name": "M. Eugene Boring",
+            "side": "christ",
+            "basis": "read",
+            "note": "Pure Son-of-Man Christology; rejects humanism & Davidic typology",
+            "bib": "Boring 2006"
+          },
+          {
+            "year": 2007,
+            "name": "Adela Yarbro Collins",
+            "side": "both",
+            "basis": "read",
+            "note": "Deliberate two-level riddle (humanity → Adam/Messiah)",
+            "bib": "Yarbro Collins 2007"
+          },
+          {
+            "year": 2012,
+            "name": "Camille Focant",
+            "side": "christ",
+            "basis": "read",
+            "note": "Contrasts the plural in 3:28 and argues from David to the greater interpreter.",
+            "bib": "Focant 2012"
+          },
+          {
+            "year": 2002,
+            "name": "John R. Donahue & Daniel J. Harrington",
+            "side": "christ",
+            "basis": "read",
+            "note": "The conclusion sums up the whole dispute. Sacred bread and time serve people.",
+            "bib": "Donahue & Harrington 2002"
+          },
+          {
+            "year": 2011,
+            "name": "Mary Ann Beavis",
+            "side": "christ",
+            "basis": "read",
+            "note": "Jesus’ prerogative in v. 28 may be an aside to readers, as in 2:10.",
+            "bib": "Beavis 2011"
+          }
+        ],
+        "url": "https://bible-canvas.app/?verse=mark-2-23&reader=commentary"
+      },
+      {
+        "title": "Historical Jesus & Son of Man studies",
+        "items": [
+          {
+            "year": 1973,
+            "name": "Geza Vermes",
+            "side": "christ",
+            "basis": "read",
+            "note": "Modest circumlocution for “I” in Mark’s context (reaffirmed 2013)",
+            "bib": "Vermes 1973"
+          },
+          {
+            "year": 1983,
+            "name": "Jack Dean Kingsbury",
+            "side": "christ",
+            "basis": "read",
+            "note": "Cryptic personal self-designation without apposition to Messiah",
+            "bib": "Kingsbury 1983"
+          },
+          {
+            "year": 2011,
+            "name": "Maurice Casey",
+            "side": "anthro",
+            "basis": "read",
+            "note": "Reconstructs Aramaic behind the saying and infers gleaning. This concerns the source.",
+            "bib": "Casey 2011"
+          },
+          {
+            "year": 2003,
+            "name": "Larry W. Hurtado",
+            "side": "christ",
+            "basis": "read",
+            "note": "Self-reference paired with extraordinary predicates",
+            "bib": "Hurtado 2003"
+          },
+          {
+            "year": 2009,
+            "name": "John P. Meier",
+            "side": "both",
+            "basis": "read",
+            "note": "Possibly authentic creation maxim, followed by a Christian conclusion.",
+            "bib": "Meier 2009"
+          },
+          {
+            "year": 2011,
+            "name": "John J. Collins",
+            "side": "christ",
+            "basis": "read",
+            "note": "Specific Danielic title; no Jewish parallel for human lordship",
+            "bib": "J. J. Collins 2011"
+          },
+          {
+            "year": 2011,
+            "name": "Craig A. Evans",
+            "side": "christ",
+            "basis": "read",
+            "note": "Proposes an analogy of promised kingship (David and Dan 7).",
+            "bib": "Evans 2011"
+          },
+          {
+            "year": 2013,
+            "name": "James D. G. Dunn",
+            "side": "both",
+            "basis": "read",
+            "note": "Pre-Markan Ps 8 / “a man like me” → Markan christological title",
+            "bib": "Dunn 2013"
+          },
+          {
+            "year": 2013,
+            "name": "Paul Owen",
+            "side": "christ",
+            "basis": "read",
+            "note": "Daniel 7 and a possible individual reading of Psalm 8.",
+            "bib": "Owen 2013"
+          }
+        ]
+      },
+      {
+        "title": "Commentaries on Matthew 12:1–8",
+        "items": [
+          {
+            "year": 1907,
+            "name": "Willoughby C. Allen",
+            "side": "christ",
+            "basis": "read",
+            "note": "Proposes a generic original behind Mark. Matthew’s conclusion concerns the Messiah.",
+            "bib": "Allen 1907"
+          },
+          {
+            "year": 1991,
+            "name": "Daniel J. Harrington",
+            "side": "christ",
+            "basis": "read",
+            "note": "Leaves open whether Matthew knew the maxim. Lordship links the two Sabbath stories.",
+            "bib": "Harrington 1991"
+          },
+          {
+            "year": 2001,
+            "name": "Ulrich Luz",
+            "side": "christ",
+            "basis": "read",
+            "note": "Mercy is greater than the Temple. Jesus gives that command priority.",
+            "bib": "Luz 2001"
+          },
+          {
+            "year": 2004,
+            "name": "W. D. Davies & Dale C. Allison Jr.",
+            "side": "christ",
+            "basis": "read",
+            "note": "Jesus is greater than the Temple. His lordship explains 12:6.",
+            "bib": "Davies & Allison 2004"
+          },
+          {
+            "year": 2005,
+            "name": "John Nolland",
+            "side": "christ",
+            "basis": "read",
+            "note": "Favors David as interpreter. Verse 8 may address the reader.",
+            "bib": "Nolland 2005"
+          },
+          {
+            "year": 2007,
+            "name": "R. T. France",
+            "side": "christ",
+            "basis": "read",
+            "note": "Lordship claims extraordinary authority over a divine institution.",
+            "bib": "France 2007"
+          },
+          {
+            "year": 2010,
+            "name": "Charles H. Talbert",
+            "side": "anthro",
+            "basis": "read",
+            "note": "Hosea gives mercy priority. The son of man in v. 8 is the human creature.",
+            "bib": "Talbert 2010"
+          },
+          {
+            "year": 2020,
+            "name": "Matthias Konradt",
+            "side": "christ",
+            "basis": "read",
+            "note": "Mercy preserves the point of Mark 2:27 in a new scriptural argument.",
+            "bib": "Konradt 2020"
+          },
+          {
+            "year": 2021,
+            "name": "R. Alan Culpepper",
+            "side": "christ",
+            "basis": "read",
+            "note": "Jesus interprets what the command permits. The maxim could sound too permissive.",
+            "bib": "Culpepper 2021"
+          },
+          {
+            "year": 2022,
+            "name": "Walter T. Wilson",
+            "side": "christ",
+            "basis": "read",
+            "note": "The healing tests the claim of David’s son, portrayed as a gentle servant.",
+            "bib": "Wilson 2022"
+          }
+        ],
+        "url": "https://bible-canvas.app/?verse=matthew-12-1&reader=commentary"
+      },
+      {
+        "title": "Commentaries on Luke 6:1–5",
+        "items": [
+          {
+            "year": 1981,
+            "name": "Joseph A. Fitzmyer",
+            "side": "christ",
+            "basis": "read",
+            "note": "Allows a generic earlier sense. Luke ends emphatically with the Son of Man.",
+            "bib": "Fitzmyer 1981"
+          },
+          {
+            "year": 1989,
+            "name": "John Nolland",
+            "side": "christ",
+            "basis": "read",
+            "note": "Jesus discloses the divine intention behind a gift to humanity.",
+            "bib": "Nolland 1989"
+          },
+          {
+            "year": 1994,
+            "name": "Darrell L. Bock",
+            "side": "christ",
+            "basis": "read",
+            "note": "Links 5:24 with the David example and considers representation as the bridge.",
+            "bib": "Bock 1994"
+          },
+          {
+            "year": 1997,
+            "name": "Joel B. Green",
+            "side": "christ",
+            "basis": "read",
+            "note": "Jesus’ authority to read Scripture is clearer than an appeal to Davidic prestige.",
+            "bib": "Green 1997"
+          },
+          {
+            "year": 2002,
+            "name": "François Bovon",
+            "side": "christ",
+            "basis": "read",
+            "note": "Proposes successive sayings turning the controversy toward Christology.",
+            "bib": "Bovon 2002"
+          },
+          {
+            "year": 2012,
+            "name": "John T. Carroll",
+            "side": "christ",
+            "basis": "read",
+            "note": "The two scenes show mercy in practice even without Mark’s maxim.",
+            "bib": "Carroll 2012"
+          },
+          {
+            "year": 2015,
+            "name": "Mikeal C. Parsons",
+            "side": "christ",
+            "basis": "read",
+            "note": "Luke condenses the argument to a pronouncement by the Davidic Messiah.",
+            "bib": "Parsons 2015"
+          },
+          {
+            "year": 2016,
+            "name": "Michael Wolter",
+            "side": "christ",
+            "basis": "read",
+            "note": "Jesus decides questions of observance. Bezae relocates the saying after the healing.",
+            "bib": "Wolter 2016"
+          }
+        ],
+        "url": "https://bible-canvas.app/?verse=luke-6-1&reader=commentary"
+      },
+      {
+        "title": "Sabbath, Law & Second Temple studies",
+        "items": [
+          {
+            "year": 1991,
+            "name": "Gerhard Dautzenberg",
+            "side": "christ",
+            "basis": "read",
+            "note": "Christological authority releasing Gentile believers from Sabbath",
+            "bib": "Dautzenberg 1991"
+          },
+          {
+            "year": 1997,
+            "name": "William R. G. Loader",
+            "side": "both",
+            "basis": "read",
+            "note": "ὥστε concludes vv. 23–27; Jesus interprets without abolishing",
+            "bib": "Loader 1997"
+          },
+          {
+            "year": 2010,
+            "name": "James G. Crossley",
+            "side": "anthro",
+            "basis": "read",
+            "note": "Explores an inclusive reading. Matthew puts greater emphasis on Jesus.",
+            "bib": "Crossley 2010"
+          },
+          {
+            "year": 2012,
+            "name": "Daniel Boyarin",
+            "side": "christ",
+            "basis": "read",
+            "note": "Messianic override rooted in Sabbath’s human realm",
+            "bib": "Boyarin 2012"
+          },
+          {
+            "year": 2014,
+            "name": "Nina L. Collins",
+            "side": "both",
+            "basis": "read",
+            "note": "Generic Hebrew starvation argument christologized in Greek; late v. 27",
+            "bib": "Nina Collins 2014"
+          },
+          {
+            "year": 2015,
+            "name": "Lutz Doering",
+            "side": "both",
+            "basis": "read",
+            "note": "Distinguishes the prohibition, the problem of hunger and the christological warrant.",
+            "bib": "Doering 2015"
+          },
+          {
+            "year": 2017,
+            "name": "Max Botner",
+            "side": "christ",
+            "basis": "read",
+            "note": "Davidic royal precedent via 11QTª 57–58 (also 2018)",
+            "bib": "Botner 2017"
+          },
+          {
+            "year": 2019,
+            "name": "John R. Van Maaren",
+            "side": "christ",
+            "basis": "read",
+            "note": "Personal teacher authority within continuing Torah observance",
+            "bib": "Van Maaren 2019"
+          },
+          {
+            "year": 2020,
+            "name": "Matthew Thiessen",
+            "side": "christ",
+            "basis": "read",
+            "note": "Lev 24:8–9 cultic priority chain + life vs. death",
+            "bib": "Thiessen 2020"
+          },
+          {
+            "year": 2024,
+            "name": "Jon D. Levenson",
+            "side": "christ",
+            "basis": "read",
+            "note": "Personal authority of David’s heir over holy bread and holy day",
+            "bib": "Levenson 2024"
+          }
+        ]
+      },
+      {
+        "title": "Synoptic and later reception",
+        "items": [
+          {
+            "year": 85,
+            "name": "Matthew 12:1–8",
+            "side": "christ",
+            "basis": "read",
+            "note": "Drops v. 27, adds “greater than the Temple” & Hos 6:6",
+            "bib": "Matthew 12"
+          },
+          {
+            "year": 90,
+            "name": "Luke 6:1–5",
+            "side": "christ",
+            "basis": "read",
+            "note": "Drops v. 27 and ὥστε; isolates Jesus’ lordship saying",
+            "bib": "Luke 6"
+          },
+          {
+            "year": 390,
+            "name": "John Chrysostom",
+            "side": "both",
+            "basis": "read",
+            "note": "Hom. Matt. 39.3: recognizes both personal lordship and common humanity",
+            "bib": "Chrysostom, Hom. Matt. 39.3"
+          },
+          {
+            "year": 2025,
+            "name": "Gleb Yastrebov",
+            "side": "anthro",
+            "basis": "reported",
+            "note": "Lecture 5a tentatively reads the two sayings inclusively.",
+            "bib": "Yastrebov"
+          }
+        ]
+      }
+    ]
+  },
+  "corrections": {
+    "title": "Claims to retire",
+    "intro": "Common shortcuts tested against the wording and context of the sources.",
+    "items": [
+      {
+        "claim": "“In Mark 2:23, the disciples were hungry and ate the grain.”",
+        "fact": "Mark never mentions the disciples’ hunger or eating. Hunger enters only with David (v. 25); Matthew (12:1) adds the disciples’ hunger and Luke (6:1) adds rubbing and eating."
+      },
+      {
+        "claim": "“In 1 Samuel 21, David gave the sacred bread to the men who were with him.”",
+        "fact": "David arrives alone in 1 Sam 21:2–7 (MT). The priest gives him the bread, as Doeg also reports in 22:9–10. Mark and Luke go on to describe David sharing it."
+      },
+      {
+        "claim": "“Proving that ‘the Son of Man’ refers to Jesus proves the claim is Davidic-messianic.”",
+        "fact": "Boring rejects the need for a Davidic type. Kingsbury distinguishes the early self-designation from an explicit messianic declaration. A personal reference alone cannot establish royal privilege."
+      },
+      {
+        "claim": "“The Mekhilta parallel (‘the Sabbath is handed over to you’) proves first-century Jews accepted general human autonomy over the Sabbath.”",
+        "fact": "The Mekhilta addresses saving life (פיקוח נפש). Compare b. Yoma 85b. The setting and the later transmission of these sayings limit what they establish about first-century practice."
+      },
+      {
+        "claim": "“Plucking a handful of grain was only a nitpicking Pharisaic fence, not real Torah.”",
+        "fact": "Exod 34:21 includes harvest in the command to rest. Philo (Mos. 2.21–22) even mentions picking fruit. Whether hand-plucking counted as harvesting still required a legal judgment."
+      },
+      {
+        "claim": "“Codex Bezae (D) and Codex W omit Mark 2:27, proving Nina Collins’s late second-century interpolation.”",
+        "fact": "D substitutes a fresh speech formula for v. 27 + ὥστε, whereas W keeps a shortened creation maxim. Neither matches Collins’s p. 63 reconstructed Greek text (Lorenz 2022, pp. 653, 766–67)."
+      },
+      {
+        "claim": "“Mark uses νόμος just as Paul does.”",
+        "fact": "OpenGNT has no occurrence of the noun νόμος in Mark. Questions of permission and commandments remain central. Vocabulary alone cannot prove or disprove Pauline influence."
+      },
+      {
+        "claim": "“Mark’s explanations (7:3–4) and Passover wording (14:12) prove a Gentile author ignorant of Judaism.”",
+        "fact": "Josephus also uses broad festival language (War 5.99, discussed by Oliver 2012, p. 182 n. 443). Explanations of customs can reflect what an author thinks readers need to know."
+      },
+      {
+        "claim": "“‘Mark within Judaism’ automatically favors an anthropological or halakhic reading.”",
+        "fact": "Boyarin (messianic override), Van Maaren (authoritative teacher), Thiessen (Lev 24 cultic chain), and Levenson (David’s heir over holy institutions) all read Mark inside Judaism without adopting generic human lordship."
+      },
+      {
+        "claim": "“If Jesus used ‘Son of Man,’ it must draw on a fixed apocalyptic title from 1 Enoch.”",
+        "fact": "The Parables of Enoch describe a heavenly judge. They offer no explicit example of Sabbath lordship. Whether an established title lies behind the Gospel usage is disputed."
+      },
+      {
+        "claim": "“Without Mark 2:27 the saying can only refer to Jesus.”",
+        "fact": "Matthew still quotes Hosea on mercy. Talbert reads 12:8 generically on that basis. Luz also emphasizes mercy, yet identifies the Lord as Jesus."
+      },
+      {
+        "claim": "“Bezae deletes the lordship saying in Luke.”",
+        "fact": "D moves Luke 6:5 after 6:10. Its separate saying to a Sabbath worker follows 6:4. This differs from what D does in Mark."
+      }
+    ]
+  },
+  "assessment": {
+    "label": "Editorial assessment",
+    "title": "Where the evidence lands",
+    "verdict": "Mark’s reader has good reason to hear Jesus in “the Son of Man.” The first use in 2:10 connects his healing with authority to forgive. Here he answers for his followers, and in 3:1–6 he acts on the principle that the day serves human good. David helps explain how one person’s decision can cover companions. Whether royal office supplies the warrant is a further question.",
+    "odds": "Confidence is highest about the personal reference in Mark, lower about a specifically royal warrant, and lowest about the wording and sequence before Mark. The models overlap too much for numerical odds.",
+    "steps": [
+      {
+        "when": "Pre-70 context",
+        "reading": "none",
+        "text": "The work charge is credible. A prohibition on harvesting does not settle every application to hand-plucking."
+      },
+      {
+        "when": "Pre-Markan stage",
+        "reading": "both",
+        "text": "A maxim and a story may have circulated separately. A generic saying that included its speaker is also possible. Neither its wording nor its original setting survives independently."
+      },
+      {
+        "when": "Mark’s Gospel (~70 CE)",
+        "reading": "christ",
+        "text": "The connection with 2:10 and the plural in 3:28 favor a personal reading. The Sabbath healing tests what that authority means in practice."
+      },
+      {
+        "when": "Rereading & Synoptics",
+        "reading": "christ",
+        "text": "Mark 12:35–37 complicates an appeal to descent. Mark 14:61–62 strengthens the messianic connection. Matthew and Luke lack the maxim and Abiathar but frame the conclusion differently."
+      }
+    ],
+    "weakLinks": [
+      "Mark never explicitly says the disciples were hungry or ate, leaving the exact connection to David’s hunger (v. 25) unstated — the strongest single gap exploited by both Boring and Meier.",
+      "Moving from “made for humanity” (v. 27) to “Jesus is lord of the Sabbath” (v. 28) still requires an unstated middle premise (representative leadership or delegated jurisdiction), which Mark’s wider narrative implies rather than states.",
+      "Neither Ahimelech’s defense nor Jesus’ answer names a royal exemption. Nor does Mark say that Jesus handed grain to anyone."
+    ],
+    "wouldChange": [
+      "An unambiguous generic use of this singular Greek formula in a closely comparable context would strengthen A. Independent early evidence for the paired sayings would help test B.",
+      "An early reading of Nob that explicitly grounds an exception in David’s anointing would strengthen D over C.",
+      "An early, independent witness linking Mark 2:27a directly to ὥστε without the maxim would support E2. Distinct circulation of the sayings before Mark would bear on E1."
+    ],
+    "closingTitle": "Why the binary misleads",
+    "closing": [
+      "The maxim answers whose good the Sabbath serves. The conclusion raises a question about who may decide what that good requires. The strongest reason to connect the two is the repeated human vocabulary. The strongest reason to distinguish them is the way Mark has already used “the Son of Man.”"
+    ]
+  },
+  "bibliography": [
+    {
+      "key": "Allen 1907",
+      "cite": "Willoughby C. Allen, A Critical and Exegetical Commentary on the Gospel according to S. Matthew, ICC (T&T Clark), 1907, on Matt 12:1–8.",
+      "basis": "read",
+      "url": "https://bible-canvas.app/?verse=matthew-12-1&reader=commentary"
+    },
+    {
+      "key": "Allison 2005",
+      "cite": "Dale C. Allison Jr., Resurrecting Jesus: The Earliest Christian Tradition and Its Interpreters (T&T Clark, 2005), pp. 160–63, 187–88.",
+      "basis": "read"
+    },
+    {
+      "key": "Back 2011",
+      "cite": "Sven-Olav Back, “Jesus and the Sabbath,” in T. Holmén & S. E. Porter (eds.), Handbook for the Study of the Historical Jesus (Brill, 2011), pp. 2597–2633.",
+      "basis": "read"
+    },
+    {
+      "key": "Balfour 2015",
+      "cite": "Glenn M. Balfour, review of Nina L. Collins, JSNT 37.5 (2015), pp. 27–28.",
+      "basis": "reported",
+      "url": "https://mdavidlitwa.com/wp-content/uploads/2013/10/jsnt-review1.pdf#page=7"
+    },
+    {
+      "key": "Beavis 2011",
+      "cite": "Mary Ann Beavis, Mark, Paideia (Baker Academic), 2011, on Mark 2:23–28.",
+      "basis": "read",
+      "url": "https://bible-canvas.app/?verse=mark-2-23&reader=commentary"
+    },
+    {
+      "key": "Bock 1994",
+      "cite": "Darrell L. Bock, Luke 1:1–9:50, BECNT (Baker Books), 1994, on Luke 6:1–5.",
+      "basis": "read",
+      "url": "https://bible-canvas.app/?verse=luke-6-1&reader=commentary"
+    },
+    {
+      "key": "Boring 2006",
+      "cite": "M. Eugene Boring, Mark: A Commentary, NTL (Westminster John Knox, 2006), pp. 88–94.",
+      "basis": "read",
+      "url": "https://bible-canvas.app/?verse=mark-2-23&reader=commentary"
+    },
+    {
+      "key": "Botner 2017",
+      "cite": "Max A. Botner, How Can Mark’s Christ Be David’s Son? (PhD thesis, University of St Andrews, 2017), pp. 96–104.",
+      "url": "https://research-repository.st-andrews.ac.uk/handle/10023/11368",
+      "basis": "read"
+    },
+    {
+      "key": "Botner 2018",
+      "cite": "Max Botner, “Has Jesus Read What David Did? Probing Problems in Mark 2:25–26,” JTS 69 (2018), pp. 484–99.",
+      "url": "https://doi.org/10.1093/jts/fly114",
+      "basis": "read"
+    },
+    {
+      "key": "Bovon 2002",
+      "cite": "François Bovon, Luke 1: A Commentary on the Gospel of Luke 1:1–9:50, Hermeneia (Fortress Press), 2002, on Luke 6:1–5.",
+      "basis": "read",
+      "url": "https://bible-canvas.app/?verse=luke-6-1&reader=commentary"
+    },
+    {
+      "key": "Bowes 2022",
+      "cite": "William B. Bowes, “Revisiting ‘the Time of Abiathar the High Priest’,” Themelios 47.2 (2022), pp. 261–77.",
+      "url": "https://www.thegospelcoalition.org/themelios/article/revisiting-the-time-of-abiathar-the-high-priest/",
+      "basis": "read"
+    },
+    {
+      "key": "Boyarin 2012",
+      "cite": "Daniel Boyarin, The Jewish Gospels: The Story of the Jewish Christ (New Press, 2012), pp. 66–70.",
+      "basis": "read"
+    },
+    {
+      "key": "Carroll 2012",
+      "cite": "John T. Carroll, Luke: A Commentary, NTL (Westminster John Knox), 2012, on Luke 6:1–5.",
+      "basis": "read",
+      "url": "https://bible-canvas.app/?verse=luke-6-1&reader=commentary"
+    },
+    {
+      "key": "Casey 2011",
+      "cite": "Maurice Casey, “The Role of Aramaic in Reconstructing the Teaching of Jesus,” in Handbook for the Study of the Historical Jesus (Brill, 2011), pp. 1360–68.",
+      "basis": "read"
+    },
+    {
+      "key": "Cho 2017",
+      "cite": "Bernardo Cho, The Rejected Son: Royal Messianism and the Jerusalem Priesthood in the Gospel of Mark (PhD thesis, University of Edinburgh, 2017), pp. 117–24 (pub. T&T Clark, 2019).",
+      "basis": "read"
+    },
+    {
+      "key": "Chrysostom, Hom. Matt. 39.3",
+      "cite": "John Chrysostom, Homilies on the Gospel of Matthew, Homily 39.3 (c. 390 CE).",
+      "url": "https://www.newadvent.org/fathers/200139.htm",
+      "basis": "read"
+    },
+    {
+      "key": "Crossley 2010",
+      "cite": "James G. Crossley, The New Testament and Jewish Law: A Guide for the Perplexed (T&T Clark, 2010), pp. 29–30.",
+      "basis": "read"
+    },
+    {
+      "key": "Crossley 2020",
+      "cite": "James G. Crossley, “Matthew and the Torah: Jesus as Legal Interpreter,” in A. Runesson & D. M. Gurtner (eds.), Matthew within Judaism (SBL Press, 2020), pp. 29–52.",
+      "url": "https://www.sbl-site.org/wp-content/uploads/2024/12/9780884144434_txt.pdf",
+      "basis": "read"
+    },
+    {
+      "key": "Culpepper 2021",
+      "cite": "R. Alan Culpepper, Matthew: A Commentary, NTL (Westminster John Knox), 2021, on Matt 12:1–8.",
+      "basis": "read",
+      "url": "https://bible-canvas.app/?verse=matthew-12-1&reader=commentary"
+    },
+    {
+      "key": "Dautzenberg 1991",
+      "cite": "Gerhard Dautzenberg, “Frühes Christentum – Gilt die Tora weiterhin?,” Orientierung 55.22 (1991), pp. 243–46.",
+      "url": "https://www.orientierung.ch/pdf/1991/JG%2055_HEFT%2022_DATUM%2019911130.PDF",
+      "basis": "read"
+    },
+    {
+      "key": "Davies & Allison 2004",
+      "cite": "W. D. Davies & Dale C. Allison Jr., Matthew: A Shorter Commentary, ed. Dale C. Allison Jr. (T&T Clark International), 2004, on Matt 12:1–8. Pp. 190–93. The full ICC volume II (Matthew 8–18, 1991) was unavailable for this passage.",
+      "basis": "read"
+    },
+    {
+      "key": "Dewey 1973",
+      "cite": "Joanna Dewey, “The Literary Structure of the Controversy Stories in Mark 2:1–3:6,” JBL 92 (1973), pp. 394–401.",
+      "url": "https://doi.org/10.2307/3263580",
+      "basis": "read"
+    },
+    {
+      "key": "Dochhorn 2014",
+      "cite": "Jan Dochhorn, “Man and the Son of Man in Mark 2:27–28,” in E.-M. Becker et al. (eds.), Mark and Paul, Part II (De Gruyter, 2014), pp. 147–68.",
+      "url": "https://doi.org/10.1515/9783110314694.147",
+      "basis": "review"
+    },
+    {
+      "key": "Doering 2010",
+      "cite": "Lutz Doering, “Sabbath and Festivals,” in C. Hezser (ed.), The Oxford Handbook of Jewish Daily Life in Roman Palestine (Oxford, 2010), pp. 566–86.",
+      "url": "https://doi.org/10.1093/oxfordhb/9780199216437.013.0031",
+      "basis": "read"
+    },
+    {
+      "key": "Doering 2015",
+      "cite": "Lutz Doering, “Jesus und der Sabbat im Licht der Qumrantexte,” in J. Frey & E. E. Popkes (eds.), Jesus, Paulus und die Texte von Qumran (Mohr Siebeck, 2015), pp. 33–61.",
+      "url": "https://noah.nrw/ulbmshsnoah/download/pdf/4282119",
+      "basis": "read"
+    },
+    {
+      "key": "Donahue & Harrington 2002",
+      "cite": "John R. Donahue & Daniel J. Harrington, The Gospel of Mark, Sacra Pagina 2 (Liturgical Press), 2002, on Mark 2:23–28.",
+      "basis": "read",
+      "url": "https://bible-canvas.app/?verse=mark-2-23&reader=commentary"
+    },
+    {
+      "key": "Dunn 2013",
+      "cite": "James D. G. Dunn, “The Son of Man in Mark,” in D. L. Bock & J. H. Charlesworth (eds.), Parables of Enoch: A Paradigm Shift (Bloomsbury T&T Clark, 2013), pp. 18–34.",
+      "basis": "read"
+    },
+    {
+      "key": "Evans 2011",
+      "cite": "Craig A. Evans, “Prophet, Sage, Healer, Messiah, and Martyr: Types and Identities of Jesus,” in Handbook for the Study of the Historical Jesus (Brill, 2011), pp. 1226–27.",
+      "basis": "read"
+    },
+    {
+      "key": "Ferguson 2019",
+      "cite": "Cameron Evan Ferguson, The Binding of Past to Present: A New Perspective on the Use of Paul in the Gospel of Mark (PhD thesis, University of Chicago, 2019), pp. 4, 121–22.",
+      "url": "https://doi.org/10.6082/uchicago.1983",
+      "basis": "read"
+    },
+    {
+      "key": "Fitzmyer 1981",
+      "cite": "Joseph A. Fitzmyer, The Gospel According to Luke I–IX, AB 28 (Doubleday), 1981, on Luke 6:1–5.",
+      "basis": "read",
+      "url": "https://bible-canvas.app/?verse=luke-6-1&reader=commentary"
+    },
+    {
+      "key": "Focant 2012",
+      "cite": "Camille Focant, The Gospel According to Mark: A Commentary (Pickwick, 2012), pp. 113–14.",
+      "basis": "read",
+      "url": "https://bible-canvas.app/?verse=mark-2-23&reader=commentary"
+    },
+    {
+      "key": "France 2002",
+      "cite": "R. T. France, The Gospel of Mark, NIGTC (Eerdmans, 2002), on 2:23–28.",
+      "basis": "read",
+      "url": "https://bible-canvas.app/?verse=mark-2-23&reader=commentary"
+    },
+    {
+      "key": "France 2007",
+      "cite": "R. T. France, The Gospel of Matthew, NICNT (Eerdmans), 2007, on Matt 12:1–8.",
+      "basis": "read",
+      "url": "https://bible-canvas.app/?verse=matthew-12-1&reader=commentary"
+    },
+    {
+      "key": "Grappe 2015",
+      "cite": "Christian Grappe, review of Nina L. Collins, RHPR 95 (2015), pp. 385–86.",
+      "url": "https://www.persee.fr/doc/rhpr_0035-2403_2015_num_95_3_1958_t7_0385_0000_2",
+      "basis": "reported"
+    },
+    {
+      "key": "Green 1997",
+      "cite": "Joel B. Green, The Gospel of Luke, NICNT (Eerdmans), 1997, on Luke 6:1–5.",
+      "basis": "read",
+      "url": "https://bible-canvas.app/?verse=luke-6-1&reader=commentary"
+    },
+    {
+      "key": "Harrington 1991",
+      "cite": "Daniel J. Harrington, The Gospel of Matthew, Sacra Pagina 1 (Liturgical Press), 1991, on Matt 12:1–8.",
+      "basis": "read",
+      "url": "https://bible-canvas.app/?verse=matthew-12-1&reader=commentary"
+    },
+    {
+      "key": "Hooker 1991",
+      "cite": "Morna D. Hooker, The Gospel According to Saint Mark, BNTC (Black, 1991), pp. 104–5, 174–75.",
+      "basis": "read",
+      "url": "https://bible-canvas.app/?verse=mark-2-23&reader=commentary"
+    },
+    {
+      "key": "Hooker 2015",
+      "cite": "Morna D. Hooker, review of Mark and Paul: Comparative Essays Part II, Enoch Seminar Online (2015).",
+      "url": "https://enochseminar.org/mark-and-pau/",
+      "basis": "read"
+    },
+    {
+      "key": "Horbury 2016",
+      "cite": "William Horbury, review of Nina L. Collins, Novum Testamentum 58 (2016), pp. 411–14.",
+      "url": "https://doi.org/10.1163/15685365-12341537",
+      "basis": "reported"
+    },
+    {
+      "key": "Hurtado 2003",
+      "cite": "Larry W. Hurtado, Lord Jesus Christ: Devotion to Jesus in Earliest Christianity (Eerdmans, 2003), p. 294.",
+      "basis": "read"
+    },
+    {
+      "key": "J. J. Collins 2011",
+      "cite": "John J. Collins, “The Son of Man in Ancient Judaism,” in Handbook for the Study of the Historical Jesus (Brill, 2011), pp. 1564–68.",
+      "basis": "read"
+    },
+    {
+      "key": "Jamieson 2026",
+      "cite": "R. B. Jamieson, review of John Van Maaren, Themelios 51.1 (2026), pp. 192–94.",
+      "url": "https://www.thegospelcoalition.org/themelios/review/the-gospel-of-marks-judaism-and-the-death-of-christ-as-a-ransom-for-many/",
+      "basis": "read"
+    },
+    {
+      "key": "Kingsbury 1983",
+      "cite": "Jack Dean Kingsbury, The Christology of Mark’s Gospel (Fortress, 1983), pp. 55, 84.",
+      "basis": "read"
+    },
+    {
+      "key": "Konradt 2020",
+      "cite": "Matthias Konradt, The Gospel according to Matthew: A Commentary (Baylor University Press), 2020, on Matt 12:1–8.",
+      "basis": "read",
+      "url": "https://bible-canvas.app/?verse=matthew-12-1&reader=commentary"
+    },
+    {
+      "key": "Kreplin 2011",
+      "cite": "Mathias Kreplin, “The Self-Understanding of Jesus,” in Handbook for the Study of the Historical Jesus (Brill, 2011), pp. 2476–84.",
+      "basis": "read"
+    },
+    {
+      "key": "LaCocque 2015",
+      "cite": "André LaCocque, Jesus the Central Jew: His Time and His People (SBL Press, 2015), pp. 44, 60, 133.",
+      "url": "https://www.sbl-site.org/wp-content/uploads/2024/12/Jesus_Cental_Jew_LaCocque_SBL.pdf",
+      "basis": "read"
+    },
+    {
+      "key": "Levenson 2024",
+      "cite": "Jon D. Levenson, Israel’s Day of Light and Joy: The Origin, Development, and Enduring Meaning of the Jewish Sabbath (Eisenbrauns, 2024), pp. 156–57, 248 nn. 73–78.",
+      "basis": "read"
+    },
+    {
+      "key": "Loader 1997",
+      "cite": "William R. G. Loader, Jesus’ Attitude towards the Law: A Study of the Gospels, WUNT 2/97 (Mohr Siebeck, 1997), pp. 33–38.",
+      "basis": "read"
+    },
+    {
+      "key": "Lorenz 2022",
+      "cite": "Peter E. Lorenz, A History of Codex Bezae’s Text in the Gospel of Mark, ANTF 53 (De Gruyter, 2022), pp. 653, 766–67.",
+      "basis": "read"
+    },
+    {
+      "key": "Luke 6",
+      "cite": "Luke 6:1–5, Greek synopsis and parallels.",
+      "url": "https://bible-canvas.app/?verse=luke-6-1",
+      "basis": "read"
+    },
+    {
+      "key": "Luz 2001",
+      "cite": "Ulrich Luz, Matthew 8–20, Hermeneia (Fortress Press), 2001, on Matt 12:1–8.",
+      "basis": "read",
+      "url": "https://bible-canvas.app/?verse=matthew-12-1&reader=commentary"
+    },
+    {
+      "key": "Marcus 2000",
+      "cite": "Joel Marcus, Mark 1–8: A New Translation with Introduction and Commentary, AB 27 (Doubleday, 2000), pp. 19–24, 241–46.",
+      "basis": "read",
+      "url": "https://bible-canvas.app/?verse=mark-2-23&reader=commentary"
+    },
+    {
+      "key": "Marcus 2009",
+      "cite": "Joel Marcus, Mark 8–16, AYB 27A (Yale University Press, 2009), pp. 849–50, 944.",
+      "basis": "read"
+    },
+    {
+      "key": "Matthew 12",
+      "cite": "Matthew 12:1–8, Greek synopsis and parallels.",
+      "url": "https://bible-canvas.app/?verse=matthew-12-1",
+      "basis": "read"
+    },
+    {
+      "key": "Meier 2009",
+      "cite": "John P. Meier, A Marginal Jew, Vol. IV: Law and Love (Yale University Press, 2009), pp. 267–92, 322–30.",
+      "basis": "read"
+    },
+    {
+      "key": "Menaḥot 95b–96a",
+      "cite": "Babylonian Talmud, Menaḥot 95b–96a, discussion of the bread at Nob.",
+      "url": "https://www.sefaria.org/Menachot.95b",
+      "basis": "read"
+    },
+    {
+      "key": "NA28 Luke 6",
+      "cite": "Nestle–Aland, Novum Testamentum Graece, 28th ed., Luke 6:1, 4–5, especially 42.6.4/4 and 42.6.5/1, /3.",
+      "url": "https://bible-canvas.app/?verse=luke-6-4&reader=apparatus",
+      "basis": "read"
+    },
+    {
+      "key": "Nickelsburg–VanderKam 2012",
+      "cite": "George W. E. Nickelsburg & James C. VanderKam, 1 Enoch: The Hermeneia Translation (Fortress, 2012), §§46–71.",
+      "basis": "read"
+    },
+    {
+      "key": "Nina Collins 2014",
+      "cite": "Nina L. Collins, Jesus, the Sabbath and the Jewish Debate: Healing on the Sabbath in the 1st and 2nd Centuries CE, LNTS 474 (Bloomsbury T&T Clark, 2014), pp. 27–107, 294–300.",
+      "basis": "read"
+    },
+    {
+      "key": "Nolland 1989",
+      "cite": "John Nolland, Luke 1:1–9:20, WBC 35A (Word Books), 1989, on Luke 6:1–5.",
+      "basis": "read",
+      "url": "https://bible-canvas.app/?verse=luke-6-1&reader=commentary"
+    },
+    {
+      "key": "Nolland 2005",
+      "cite": "John Nolland, The Gospel of Matthew, NIGTC (Eerdmans), 2005, on Matt 12:1–8.",
+      "basis": "read",
+      "url": "https://bible-canvas.app/?verse=matthew-12-1&reader=commentary"
+    },
+    {
+      "key": "Oliver 2012",
+      "cite": "Isaac W. Oliver, Torah Praxis after 70 C.E. (PhD thesis, University of Michigan, 2012), p. 182 n. 443.",
+      "url": "https://hdl.handle.net/2027.42/93865",
+      "basis": "read"
+    },
+    {
+      "key": "Oliver 2022",
+      "cite": "Isaac W. Oliver, “Being Fair to the Pharisees: The Sabbath Praxis of the Pharisees from a Jewish Latin-American Perspective,” Currents in Theology and Mission 49 (2022), p. 18.",
+      "basis": "read"
+    },
+    {
+      "key": "OpenGNT",
+      "cite": "OpenGNT 3.3, Greek text of the Gospels, via Synoptic Canvas.",
+      "url": "https://bible-canvas.app/?view=1&lang=opengnt&interlinear=1&verse=mark-2-23",
+      "basis": "read"
+    },
+    {
+      "key": "Owen 2013",
+      "cite": "Paul Owen, “Aramaic and Greek Representations of the ‘Son of Man’ and the Importance of the Parables of Enoch,” in Parables of Enoch (Bloomsbury T&T Clark, 2013), pp. 120–23.",
+      "basis": "read"
+    },
+    {
+      "key": "Parsons 2015",
+      "cite": "Mikeal C. Parsons, Luke, Paideia (Baker Academic), 2015, on Luke 6:1–5.",
+      "basis": "read",
+      "url": "https://bible-canvas.app/?verse=luke-6-1&reader=commentary"
+    },
+    {
+      "key": "Philo",
+      "cite": "Philo, Life of Moses 2.21–22, Sabbath rest and plants.",
+      "url": "https://philipharland.com/Courses/Readings/3106/Philo%2C%20Life%20of%20Moses%20%28excerpts%20from%20books%201%20and%202%29.pdf#page=19",
+      "basis": "read"
+    },
+    {
+      "key": "Psalm 8",
+      "cite": "Psalm 8:5–9 (Hebrew and Greek numbering), humanity and dominion.",
+      "url": "https://bible.usccb.org/bible/psalms/8",
+      "basis": "read"
+    },
+    {
+      "key": "Samuel",
+      "cite": "1 Samuel 21–22, 30. Hebrew numbering and Septuagint (1 Kingdoms), compared with English versification.",
+      "url": "https://bible.usccb.org/bible/1samuel/21",
+      "basis": "read"
+    },
+    {
+      "key": "Sanders & Davies 1989",
+      "cite": "E. P. Sanders & Margaret Davies, Studying the Synoptic Gospels (SCM / Trinity Press, 1989), pp. 73–74, 99–100, 125.",
+      "basis": "read"
+    },
+    {
+      "key": "Sanders 1993",
+      "cite": "E. P. Sanders, The Historical Figure of Jesus (Allen Lane, 1993), pp. 214–15.",
+      "basis": "read"
+    },
+    {
+      "key": "Sariola 1990",
+      "cite": "Heikki Sariola, Markus und das Gesetz: Eine redaktionskritische Untersuchung, AASF DHL 56 (Helsinki, 1990), pp. 77–104.",
+      "basis": "reported"
+    },
+    {
+      "key": "Talbert 2010",
+      "cite": "Charles H. Talbert, Matthew, Paideia (Baker Academic), 2010, on Matt 12:1–8.",
+      "basis": "read",
+      "url": "https://bible-canvas.app/?verse=matthew-12-1&reader=commentary"
+    },
+    {
+      "key": "Thielman 1999",
+      "cite": "Frank Thielman, The Law and the New Testament: The Question of Continuity (Crossroad, 1999), pp. 64–66, 144–45.",
+      "basis": "read"
+    },
+    {
+      "key": "Thiessen 2020",
+      "cite": "Matthew Thiessen, Jesus and the Forces of Death (Baker Academic, 2020), pp. 155–62.",
+      "basis": "read"
+    },
+    {
+      "key": "Tuckett 2001",
+      "cite": "Christopher M. Tuckett, Christology and the New Testament (Westminster John Knox, 2001), p. 113.",
+      "basis": "read"
+    },
+    {
+      "key": "van Kooten 2025",
+      "cite": "George van Kooten, “An Archimedean Point for Dating the Gospels,” Novum Testamentum 67 (2025), pp. 310–31 (esp. 325–26).",
+      "url": "https://doi.org/10.1163/15685365-bja10101",
+      "basis": "read"
+    },
+    {
+      "key": "Van Maaren 2019",
+      "cite": "John R. Van Maaren, The Gospel of Mark within Judaism: Reading the Second Gospel in Its Ethnic Landscape (PhD thesis, McMaster University, 2019), pp. 301–4.",
+      "url": "https://doi.org/10.71548/11849",
+      "basis": "read"
+    },
+    {
+      "key": "Van Maaren 2024",
+      "cite": "John Van Maaren, “The Salvific Significance of Torah and Jesus’s Death as a Ransom for Many in Mark’s Narrative World,” JJMJS 11 (2024), pp. 54–57.",
+      "basis": "read"
+    },
+    {
+      "key": "Vermes 1973",
+      "cite": "Geza Vermes, Jesus the Jew: A Historian’s Reading of the Gospels (Collins, 1973), pp. 163–69, 180–81.",
+      "basis": "read"
+    },
+    {
+      "key": "Vermes 2013",
+      "cite": "Geza A. Vermes, “The Son of Man Debate Revisited (1960–2012),” in Parables of Enoch (Bloomsbury T&T Clark, 2013), pp. 3–17.",
+      "basis": "read"
+    },
+    {
+      "key": "Walck 2013",
+      "cite": "Leslie Walck, “The Parables of Enoch and the Synoptic Gospels,” in Parables of Enoch (Bloomsbury T&T Clark, 2013), pp. 240–41.",
+      "basis": "read"
+    },
+    {
+      "key": "Williams 2023",
+      "cite": "Logan Williams, “Melchizedek, the Son of Man, and Eschatological Jubilee: The Sin-Forgiving Messiahs in 11QMelchizedek and Mark,” JSNT 46.2 (2023), pp. 111–49 (esp. 134–36).",
+      "url": "https://doi.org/10.1177/0142064X231191176",
+      "basis": "read"
+    },
+    {
+      "key": "Willker 2015",
+      "cite": "Wieland Willker, A Textual Commentary on the Greek Gospels, Vol. 2: Mark, 12th ed. (Bremen, 2015), variant units 46–47.",
+      "url": "https://www.willker.de/wie/TCG/TC-Mark.pdf",
+      "basis": "read"
+    },
+    {
+      "key": "Wilson 2022",
+      "cite": "Walter T. Wilson, The Gospel of Matthew, vol. 1, Matthew 1–13 (Eerdmans), 2022, on Matt 12:1–8.",
+      "basis": "read",
+      "url": "https://bible-canvas.app/?verse=matthew-12-1&reader=commentary"
+    },
+    {
+      "key": "Wise–Abegg–Cook 1996",
+      "cite": "Michael Wise, Martin Abegg Jr. & Edward Cook, The Dead Sea Scrolls: A New Translation (HarperSanFrancisco, 1996), pp. 68–69, 280, 452, 486.",
+      "basis": "read"
+    },
+    {
+      "key": "Wolter 2016",
+      "cite": "Michael Wolter, The Gospel According to Luke, vol. 1, Luke 1–9:50 (Baylor University Press), 2016, on Luke 6:1–5.",
+      "basis": "read",
+      "url": "https://bible-canvas.app/?verse=luke-6-1&reader=commentary"
+    },
+    {
+      "key": "Yarbro Collins & J. J. Collins 2008",
+      "cite": "Adela Yarbro Collins & John J. Collins, King and Messiah as Son of God (Eerdmans, 2008), pp. 160–62.",
+      "basis": "read"
+    },
+    {
+      "key": "Yarbro Collins 2007",
+      "cite": "Adela Yarbro Collins, Mark: A Commentary, Hermeneia (Fortress, 2007), pp. 6, 203–5, 345–47.",
+      "basis": "read",
+      "url": "https://bible-canvas.app/?verse=mark-2-23&reader=commentary"
+    },
+    {
+      "key": "Yastrebov",
+      "cite": "Gleb Yastrebov, Lecture 5a, “Суббота в Евангелиях. Эпизод с колосьями” (lecture summarized in study notes).",
+      "basis": "reported"
+    },
+    {
+      "key": "Yoma 85b",
+      "cite": "Babylonian Talmud, Yoma 85b, Sabbath and preservation of life.",
+      "url": "https://www.sefaria.org/Yoma.85b",
+      "basis": "read"
+    }
+  ]
+}
