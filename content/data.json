@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Who Is Lord of the Sabbath?",
-    "subtitle": "Mark 2:23–28 — human need, David at Nob, and Jesus’ authority",
-    "lede": "When Pharisees ask why Jesus’ disciples are doing what is “not lawful” on the Sabbath, Jesus answers with a rewritten story about David eating forbidden bread, a saying about what the Sabbath is for, and a claim about the Son of Man. Both halves of his reply turn on one question: on what grounds does he defend his disciples — human need and the Sabbath’s purpose, or his own authority as leader and Son of Man? This page sets out the primary texts, five unified models, and twenty-four arguments so the whole defense can be traced step by step.",
+    "subtitle": "Mark 2:23–28 — David at Nob, the Son of Man, and how to read Mark",
+    "lede": "When Pharisees ask why Jesus’ disciples are doing what is “not lawful” on the Sabbath, Jesus answers with a rewritten story about David eating forbidden bread, a universal saying about what the Sabbath is for, and a claim that the Son of Man is lord even of the Sabbath. On what grounds does he defend them — human need, or his own authority? Did Mark craft a coherent argument here, or stitch rough traditions together without smoothing out the seams? And does his reply liberate Gentile believers from the Sabbath (like Paul), or argue inside Judaism? This page sets out the primary texts, five competing models, and twenty-six arguments — including how far we can reliably see behind Mark’s Greek.",
     "basisLegend": {
       "read": "Relevant passage checked directly in the cited text or apparatus",
       "review": "Known through a review, abstract or limited preview",
@@ -327,7 +327,7 @@
       {
         "id": "second-temple",
         "tone": "none",
-        "title": "Jewish contexts around the turn of the era",
+        "title": "Second Temple & early Christ-movement contexts",
         "summary": "These works differ in date, genre and community. Some dates overlap or follow Mark.",
         "items": [
           {
@@ -420,6 +420,32 @@
             "note": "This makes the objection to plucking intelligible. It cannot establish how every group classified a handful of grain.",
             "source": "Philo; Doering 2015, p. 40 n. 26",
             "basis": "read"
+          },
+          {
+            "siglum": "Paul: Gal 2:11–14 & Rom 14:5–20",
+            "short": "Paul (Gal/Rom)",
+            "name": "Table conflict at Antioch, keeping days, and “all things clean”",
+            "date": "c. 50–57 CE",
+            "year": 55,
+            "milieu": "Early Gentile mission",
+            "tone": "none",
+            "attests": "Gal 2 documents early Jewish-Christian dispute over Gentile table fellowship; Rom 14:5–9 relates keeping a day to Christ’s lordship (without naming Sabbath, David, or Mark’s maxim); Rom 14:14, 20 parallels Mark 7:15, 19.",
+            "note": "Primary control for testing whether Mark’s Sabbath dispute reflects a Pauline or wider Hellenistic Gentile-mission agenda, versus an intra-Jewish dispute.",
+            "source": "Paul, Gal 2 & Rom 14; Dautzenberg 1991, pp. 243–46; Meier 2009, pp. 394–97",
+            "basis": "read"
+          },
+          {
+            "siglum": "Josephus, War 5.99 & Let. Aris. 305–306",
+            "short": "Josephus/Aristeas",
+            "name": "Jewish writers using broad festival dates and “all the Jews” generalizations",
+            "date": "c. 150 BCE – 75 CE",
+            "year": -25,
+            "milieu": "Hellenistic & Judean Judaism",
+            "tone": "none",
+            "attests": "Josephus (War 5.99) treats Unleavened Bread broadly on the 14th (cf. Mark 14:12), while the Letter of Aristeas (§§305–306) writes in an outsider voice about handwashing as a custom of all Jews (cf. Mark 7:2–4).",
+            "note": "Weakens quick ethnic inferences that Mark’s cultural glosses or Passover phrasing prove a Gentile author ignorant of Judaism.",
+            "source": "Josephus & Aristeas; Oliver 2012, p. 182 n. 443; Yarbro Collins 2007, pp. 6, 345–47",
+            "basis": "read"
           }
         ]
       },
@@ -492,6 +518,19 @@
             "attests": "Mark never uses the noun νόμος (“law”); women wait until Sabbath ends to buy spices (16:1).",
             "note": "These observations leave open both Mark’s attitude to Gentile practice and the question of Pauline influence.",
             "source": "Van Maaren 2019, pp. 301–4; Van Maaren 2024, pp. 54–57",
+            "basis": "read"
+          },
+          {
+            "siglum": "Mark 7:1–23 & 10:2–12",
+            "short": "Mk 7 & 10",
+            "name": "Mark’s wider pattern on Torah (washing, food, and divorce)",
+            "date": "c. 70 CE",
+            "year": 70,
+            "milieu": "Whole Gospel",
+            "tone": "none",
+            "attests": "Mark 7:8–13 defends a Mosaic command (honoring parents); 10:2–12 tightens divorce against Deut 24; 7:19 (“declaring all foods clean”) is fiercely disputed (editorial abolition vs. Gentile exemption vs. digestive reading).",
+            "note": "Prevents flattening Mark into simple law-abolition: Mark’s stance varies by commandment and cannot be assumed from 2:28 alone.",
+            "source": "Van Maaren 2019, pp. 301–4; Loader 1997, pp. 34–35; Dautzenberg 1991, pp. 245–46",
             "basis": "read"
           }
         ]
@@ -747,7 +786,7 @@
             "bib": "Dunn 2013"
           }
         ],
-        "note": "An account of earlier tradition must also explain what a reader encounters in the finished story.",
+        "note": "Worth weighing seriously (Dunn, Casey in different forms), yet every pre-Markan stage is reconstructed backwards from Mark’s Greek — no independent witness to an earlier form survives.",
         "davidRole": "Originally a counterexample of need (or independent chreia), reshaped in retelling around David acting for “those with him” so it foreshadows Jesus covering his disciples.",
         "sonOfManRole": "Pre-Markan parallelism between “human being” (v. 27) and an idiomatic “son of man” (v. 28) becomes a personal christological claim once Mark places it after 2:10."
       },
@@ -934,8 +973,8 @@
       },
       {
         "id": "E",
-        "title": "Composition and a proposed later insertion",
-        "short": "Argues that Mark 2:23–28 never formed a single seamless syllogism: separate traditions — the David dispute, the Sabbath maxim, and the Son of Man punchline — were joined during composition (E1) or later transmission (E2).",
+        "title": "Loose Compilation / Unresolved Seams (E1) & Proposed Late Insertion (E2)",
+        "short": "Questions the assumption that Mark 2:23–28 forms a seamless argument at all. Mark may have compiled separate received traditions without smoothing away their clashes — or simply written loosely (E1) — which is why Abiathar, the missing Sabbath, the unstated hunger, and the abrupt v. 27–28 jump sit right on the surface, and why Matthew and Luke immediately repaired them. A separate, much stronger proposal (E2) argues a scribe inserted v. 27 after Mark.",
         "stemma": {
           "nodes": [
             {
@@ -966,14 +1005,14 @@
           ]
         },
         "explains": [
-          "E1 explains the renewed speech introduction and changes of subject.",
-          "E2 could explain why both parallels lack the maxim, if it was absent in their source.",
-          "Nina Collins reconstructs a Hebrew argument from mortal danger, then a Greek christological reading and finally an inserted maxim."
+          "E1 takes the text’s visible seams at face value — wrong priest (Abiathar), non-Sabbath 1 Sam 21, unstated hunger, and v. 27’s renewed speech formula (Καὶ ἔλεγεν αὐτοῖς) — without forcing Mark into a tight syllogism.",
+          "Explains why both Matthew (12:1–8) and Luke (6:1–5) — our earliest readers of Mark — immediately repaired these exact friction points.",
+          "E2 (Nina Collins) offers a radical textual alternative for why Matthew and Luke lack v. 27, reconstructing a Hebrew starvation argument later expanded in Greek."
         ],
         "costs": [
-          "E2 needs evidence for the earlier wording. D and W both diverge from the sequence reconstructed by Nina Collins. A parallel in later rabbinic tradition cannot date a Greek addition.",
-          "The historical setting of the grainfield exchange remains disputed. Back defends an early core where Meier sees Christian composition.",
-          "Even if composite in origin, Mark’s finished text still demands an account of how its final reader holds vv. 25–28 together."
+          "E1 risks underplaying deliberate shaping already visible inside Mark’s Greek (shifting the giver to David, naming “those with him” twice, echoing οὐκ ἔξεστιν from v. 24 in v. 26).",
+          "E1’s proponents flatly disagree on which stratum came first (Meier, Loader, Vouga, Back, Sariola), and zero independent pre-Markan witnesses survive to adjudicate them.",
+          "E2 lacks manuscript support for its reconstructed wording: D and W diverge from Collins’s text, and a later rabbinic parallel cannot date a Greek interpolation."
         ],
         "holders": [
           {
@@ -1019,7 +1058,7 @@
             "bib": "Loader 1997"
           }
         ],
-        "note": "The trace distinguishes E1 from E2 in the row judgments. An argument for a literary join gives no date for a manuscript change.",
+        "note": "E1 (rough compilation / imperfect coherence inside Mark) and E2 (post-Markan scribal interpolation) are very different claims. Skepticism about E2 does not remove E1’s challenge to assuming Mark wrote a watertight argument.",
         "davidRole": "An originally separate controversy story about David’s need (which explains why 1 Sam 21 has no Sabbath and Mark 2:23 never says the disciples were hungry).",
         "sonOfManRole": "V. 27 restarts with a fresh speech formula (Καὶ ἔλεγεν αὐτοῖς) to attach a universal maxim — either joined by Mark (E1) or, on Collins’s disputed view, added later (E2) — before the christological climax in v. 28."
       }
@@ -1528,8 +1567,8 @@
           },
           {
             "id": "3.4",
-            "title": "Mark within Judaism and the question of Gentile observance",
-            "claim": "Does v. 28 release Gentile believers from Sabbath observance, or establish Jesus’ teaching authority within continuing Torah observance?",
+            "title": "Who is Mark — and is he liberating Gentile Christians from the Sabbath?",
+            "claim": "Does Mark write with a Pauline or Gentile-mission agenda suspending Sabbath observance, or argue inside Judaism — and how much can we know about Mark’s own background?",
             "favours": "open",
             "bearsOn": {
               "A": "neutral",
@@ -1540,29 +1579,39 @@
             },
             "pro": [
               {
-                "text": "Dautzenberg argues vv. 25–27 presuppose Sabbath’s validity while v. 28 suspends compulsory Sabbath observance for Gentile churches navigating the Decalogue.",
-                "ref": "Dautzenberg 1991, p. 245",
+                "text": "Dautzenberg argues vv. 25–27 presuppose Sabbath’s validity while v. 28 places the Son of Man above it, suspending compulsory Sabbath observance for Gentile churches navigating the Decalogue within a wider Hellenistic Jewish-Christian mission (comparable to Paul’s Rom 14:5–9).",
+                "ref": "Dautzenberg 1991, pp. 243–46; Paul, Gal 2 & Rom 14",
                 "basis": "read"
               },
               {
-                "text": "Ferguson links 3:1–6’s hardened hearts to Mark 8’s bread/leaven within a case for Pauline letter engagement.",
-                "ref": "Ferguson 2019, pp. 4, 121–22",
+                "text": "Marcus identifies real Pauline affinities across Mark (especially around the cross and food in 7:15–19), and Ferguson links 3:1–6’s hardened hearts to Mark 8 within a case for Pauline letter engagement.",
+                "ref": "Marcus 2000, pp. 19–24, 73–75; Ferguson 2019, pp. 4, 121–22",
+                "basis": "read"
+              },
+              {
+                "text": "Mark’s cultural explanations (7:2–4 on washing, 14:12 on Passover, 15:42 on preparation day) and Aramaic translations show a writer addressing an audience that includes Gentiles unfamiliar with Judean customs.",
+                "ref": "Donahue & Harrington 2002, Mark 2:23–28; Jamieson 2026, pp. 192–94",
                 "basis": "read"
               }
             ],
             "contra": [
               {
-                "text": "Mark never uses νόμος, asks what is lawful on Sabbath in 3:4, and shows women observing Sabbath before visiting the tomb (15:42–16:1); Van Maaren reads 2:28 as personal authority within Judaism.",
+                "text": "Mark never uses the noun νόμος, makes Jesus argue from “what is lawful” in 3:4, tightens divorce in 10:2–12, defends Mosaic honor-parents in 7:8–13, and shows followers keeping Sabbath in 15:42–16:1. Loader and Van Maaren read 2:28 as personal authority within continuing observance, not Gentile release.",
                 "ref": "Van Maaren 2019, pp. 301–4; Van Maaren 2024, pp. 54–57; Loader 1997, pp. 34–35",
                 "basis": "read"
               },
               {
-                "text": "In a 2026 review of Van Maaren, Jamieson accepts the critique of wholesale Torah rejection while pressing Mark 7:27 and 13:9–10 on Gentile proclamation.",
-                "ref": "Jamieson 2026, pp. 192–94",
+                "text": "Paul’s closest Sabbath-adjacent passage (Rom 14:5–9) never mentions Sabbath, David, or Mark’s maxim, and permits differing practice rather than defending a specific act — weak evidence for direct Pauline borrowing on Sabbath.",
+                "ref": "Paul, Gal 2 & Rom 14; Meier 2009, pp. 394–97",
+                "basis": "read"
+              },
+              {
+                "text": "Cultural explanations and broad festival dates cannot prove Mark was an ignorant Gentile: Josephus uses broad Passover/Unleavened Bread wording (War 5.99), the Jewish Letter of Aristeas (§§305–306) generalizes about “all the Jews,” and a Jewish Paul could relax requirements for Gentiles without ceasing to be Jewish.",
+                "ref": "Josephus & Aristeas; Oliver 2012, p. 182 n. 443; Yarbro Collins 2007, pp. 6, 345–47",
                 "basis": "read"
               }
             ],
-            "status": "None of these verses directly addresses what Gentiles must do. A ruling within continued observance fits several accounts of Jesus’ authority."
+            "status": "Mark 2:23–28 never directly addresses what Gentiles must observe, nor settles Mark’s biography or direct use of Paul’s letters. Whether Mark had a Gentile-liberating Torah agenda depends on weighing the entire Gospel (above all 7:1–23), not reading it off 2:28."
           },
           {
             "id": "3.5",
@@ -1773,8 +1822,8 @@
       },
       {
         "id": "plausibility",
-        "title": "Historical plausibility and anachronism",
-        "question": "Which readings make sense inside first-century Judaism — and does Mark himself reason halakhically?",
+        "title": "Historical plausibility, coherence, and method",
+        "question": "Does the passage fit first-century Judaism — should we assume Mark wrote coherently — and how far can we see behind Mark’s Greek?",
         "items": [
           {
             "id": "5.1",
@@ -1874,6 +1923,94 @@
               }
             ],
             "status": "The two questions coexist. The vocabulary cannot decide Mark’s ethnicity, his sources or which account of authority is best."
+          },
+          {
+            "id": "5.4",
+            "title": "Should we assume Mark wrote a coherent argument at all?",
+            "claim": "What if Mark did not craft a watertight syllogism — either compiling received material loosely without ironing out contradictions, or simply writing imprecisely?",
+            "favours": "open",
+            "bearsOn": {
+              "A": "strains",
+              "B": "neutral",
+              "C": "strains",
+              "D": "strains",
+              "E": "supports"
+            },
+            "pro": [
+              {
+                "text": "Four concrete blemishes sit right on the surface of Mark’s Greek: the wrong high priest (Abiathar instead of Ahimelech), a non-Sabbath OT text (1 Sam 21), unstated disciples’ hunger despite citing David’s hunger, and a renewed speech formula (Καὶ ἔλεγεν αὐτοῖς, v. 27) followed by a subject-shifting ὥστε (v. 28).",
+                "ref": "Samuel; Meier 2009, pp. 275–84; Sanders & Davies 1989",
+                "basis": "read"
+              },
+              {
+                "text": "Both Matthew (12:1–8) and Luke (6:1–5) — our earliest readers of Mark — immediately repaired these exact friction points: supplying hunger or eating, deleting Abiathar, omitting v. 27, and (in Matthew) adding Temple priests profaning the Sabbath plus Hosea 6:6.",
+                "ref": "Luz 2001; Bovon 2002; Konradt 2020",
+                "basis": "read"
+              },
+              {
+                "text": "Assuming an ancient compiler had to produce seamless logical coherence risks inventing theological bridges Mark never intended when he may simply have preserved rough inherited units side by side.",
+                "ref": "Loader 1997, pp. 34–35; Sariola 1990",
+                "basis": "read"
+              }
+            ],
+            "contra": [
+              {
+                "text": "Mark’s retelling of 1 Samuel 21 is not random carelessness: it shifts the giver from priest to David, names “those with him” twice, strips away the priest’s consent, and mirrors the Pharisees’ exact charge (οὐκ ἔξεστιν, v. 24 → v. 26).",
+                "ref": "Botner 2018, pp. 494–96; Marcus 2000, pp. 244–46",
+                "basis": "read"
+              },
+              {
+                "text": "The pericope sits inside a carefully structured five-part controversy cycle (2:1–3:6) that pairs 2:10 with 2:28 and leads directly into the Sabbath healing and death plot (3:1–6). Ancient controversy chreiai worked by dramatic escalation, not formal syllogisms.",
+                "ref": "Dewey 1973; Focant 2012, Mark 2:23–28; Boring 2006, pp. 88–94",
+                "basis": "read"
+              }
+            ],
+            "rejoinder": [
+              {
+                "text": "Purposeful dramatic shaping and logical roughness are not mutually exclusive: Mark can steer an episode toward a clear christological punchline while still leaving genuine seams and unresolved gaps between 1 Sam 21, v. 27, and v. 28.",
+                "ref": "Hooker 1991, Mark 2:23–28; Yarbro Collins 2007, pp. 203–5",
+                "basis": "read"
+              }
+            ],
+            "status": "We should not assume Mark wrote a flawless syllogism. The roughness is real enough that any strong reading must explain both the deliberate shaping and the visible seams."
+          },
+          {
+            "id": "5.5",
+            "title": "Can we reliably reconstruct pre-Markan stages behind Mark’s Greek?",
+            "claim": "Many scholars reconstruct Aramaic originals or pre-Markan growth stages — should we treat those reconstructions as history, or as careful, unverifiable hypotheses?",
+            "favours": "open",
+            "bearsOn": {
+              "A": "strains",
+              "B": "strains",
+              "C": "neutral",
+              "D": "neutral",
+              "E": "strains"
+            },
+            "pro": [
+              {
+                "text": "Major scholars offer distinct diachronic reconstructions worth knowing: Casey (2011) reconstructs an Aramaic bar ʾĕnāšā dispute; Dunn (2013) traces a pre-Markan universal/idiomatic saying reframed by Mark; Meier (2009, pp. 283–93) separates Christian vv. 23–26, possibly authentic v. 27, and Markan v. 28; Loader (1997, p. 44 n. 82) compares an early v. 27 expansion with Vouga’s view that vv. 23–26, 28 preceded v. 27.",
+                "ref": "Casey 2011, pp. 1360–68; Dunn 2013, pp. 21–22, 33–34; Meier 2009, pp. 283–93; Loader 1997, p. 44 n. 82",
+                "basis": "read"
+              },
+              {
+                "text": "Looking for earlier stages is not arbitrary: the renewed introduction in v. 27, the shift from David to creation, and the parallel structure of vv. 27–28 genuinely look like seams where separate units could have met.",
+                "ref": "Bovon 2002; Yarbro Collins 2007, pp. 203–5",
+                "basis": "read"
+              }
+            ],
+            "contra": [
+              {
+                "text": "Zero independent pre-Markan witnesses survive for Mark 2:23–28 (no Aramaic document, no Q parallel, no Gospel of Thomas saying, no Pauline quotation). Notably, the reconstructions contradict one another on which verse is earliest (v. 26 vs. v. 27 vs. v. 28).",
+                "ref": "Allison 2005, pp. 160–63; Hooker 1991, Mark 2:23–28",
+                "basis": "read"
+              },
+              {
+                "text": "Inferring diachronic layers purely from tensions inside one finished Greek text is circular: the same friction can reflect stitched older sources, loose single-pass writing, or ancient rhetorical convention. By contrast, comparing Mark against Matthew 12 and Luke 6 rests on surviving texts we can actually read.",
+                "ref": "Boring 2006, pp. 88–94; Luz 2001",
+                "basis": "read"
+              }
+            ],
+            "status": "Include the major pre-Markan reconstructions and credit their proponents, but hold them lightly: none is independently verifiable, and our reading of Mark’s finished text should survive even if every pre-Markan timeline proves wrong."
           }
         ]
       }
@@ -2357,9 +2494,9 @@
   },
   "assessment": {
     "label": "Editorial assessment",
-    "title": "So what is Mark’s Jesus saying?",
-    "verdict": "Jesus answers a complaint about his disciples by pointing to David, who took a forbidden holy thing in a time of need and shared it with the people who followed him. He is saying: you do not condemn David and his men, so do not condemn mine. Then he states the principle behind the defense: the Sabbath exists for human good (v. 27), and he — the Son of Man of 2:10 — has the authority to say what that requires (v. 28).",
-    "odds": "Confidence is highest on three points: David’s story argues both that a holy rule can yield to need and that a leader answers for his companions, and Mark’s singular “Son of Man” refers to Jesus. Confidence is more guarded — more likely than not on a rereading of Mark 10–12, never explicit in chapter 2 — on a specifically royal/messianic warrant, and lowest on the exact wording and sequence before Mark.",
+    "title": "What we can — and cannot — conclude",
+    "verdict": "Read Mark 2:23–28 as a coherent whole, and a modern humanitarian reading (“anyone who is hungry may override the Sabbath”) breaks down in a first-century Jewish world: the only way David feeding “those with him” (vv. 25–26) and the Son of Man’s lordship (v. 28, eighteen verses after 2:10) cohere is as a claim about Jesus’ own personal authority — with a quieter Davidic-messianic overtone that sharpens later in the Gospel. Yet Mark’s defense is not a watertight syllogism: its seams are real enough that loose compilation or rough writing remains a live possibility, and Matthew and Luke both immediately repaired them. Nor does 2:23–28 settle Mark’s wider agenda on Torah, Paul, or Gentile observance, or let us prove what stood behind Mark’s Greek.",
+    "odds": "Rather than pretending we can watch pre-Markan strata unfold like a documentary, the clearest verdict separates four levels of certainty — from what sits directly on the page of Mark’s Greek to what remains genuinely unsettled or speculative.",
     "halves": [
       {
         "title": "With David",
@@ -2402,41 +2539,41 @@
     ],
     "steps": [
       {
-        "when": "Pre-70 context",
-        "reading": "none",
-        "text": "The work charge is credible (Exod 34:21; Philo), though whether hand-plucking counted as harvesting remained a legal judgment. No pre-70 Jewish text grants humanity at large autonomous “lordship” over a Decalogue command outside mortal danger."
+        "when": "1 · Clear in Mark’s text",
+        "reading": "christ",
+        "text": "In Mark’s finished narrative, singular ὁ υἱὸς τοῦ ἀνθρώπου points to Jesus (paired with 2:10, contrasted with plural “sons of men” in 3:28), not generic human autonomy. Mark’s Jesus retells 1 Sam 21 to spotlight both need and a leader providing for “those with him,” states the Sabbath’s purpose (v. 27), and immediately tests that authority by healing in 3:1–6."
       },
       {
-        "when": "Pre-Markan stage",
+        "when": "2 · Real roughness",
         "reading": "both",
-        "text": "The David dispute and the Sabbath maxim may well have circulated separately, and an Aramaic inclusive or self-referential saying (“a man like me,” Model B) is plausible here — though neither its exact wording nor its setting survives independently."
+        "text": "Mark’s argument does not work as a neat syllogism: Abiathar is the wrong priest, 1 Sam 21 is not a Sabbath story, the disciples’ hunger is never stated, and v. 27 restarts (Καὶ ἔλεγεν αὐτοῖς) before a jarring ὥστε into v. 28. Whether Mark loosely compiled received pieces or simply wrote imprecisely, Matthew and Luke’s immediate repairs confirm the friction is genuinely there."
       },
       {
-        "when": "Mark’s Gospel (~70 CE)",
-        "reading": "christ",
-        "text": "Mark weaves both halves into one escalating controversy (2:1–3:6): David’s rewritten provision for “those with him” sets up Jesus’ personal authority as Son of Man (2:10; vs. plural 3:28), immediately tested in the Sabbath healing of 3:1–6."
+        "when": "3 · Unsettled: Torah & Paul",
+        "reading": "none",
+        "text": "Nothing in 2:23–28 abolishes the Sabbath or proves a Pauline agenda to liberate Gentile Christians from Torah (zero νόμος, “what is lawful” in 3:4, stricter divorce in 10:2–12, Sabbath rest in 15:42–16:1; Rom 14:5–9 never cites this dispute). Cultural glosses (7:2–4; 14:12) reveal what Mark’s audience needed explained, not his own ethnicity (cf. Josephus War 5.99; Let. Aris. 305–306)."
       },
       {
-        "when": "Rereading & Synoptics",
-        "reading": "christ",
-        "text": "Mark 12:35–37 complicates any simple appeal to Davidic descent while 14:61–62 unites Messiah and Son of Man. Matthew (12:1–8) and Luke (6:1–5) drop v. 27 and Abiathar, sharpening the christological focus in different ways."
+        "when": "4 · Speculative behind Mark",
+        "reading": "both",
+        "text": "Pre-Markan reconstructions (Casey’s Aramaic idiom, Dunn’s two-stage shift, Meier’s, Loader’s, or Vouga’s strata) are valuable hypotheses for why the seams exist — but they contradict one another and have zero independent witnesses. Keep them on the table, hold them skeptically, and remember that only the shift from Mark to Matthew and Luke can be observed directly."
       }
     ],
     "weakLinks": [
-      "Mark never says the disciples were hungry or ate; the bridge from David’s hunger (v. 25) to the grainfield depends on what the reader infers.",
-      "1 Samuel 21–22 neither mentions the Sabbath nor grounds David’s act in royal privilege (Ahimelech cites loyalty in Saul’s house), and Jesus never hands grain to the disciples.",
-      "Moving from “made for humanity” (v. 27) to “Jesus is lord of the Sabbath” (v. 28) still relies on an unstated middle term — representative leadership or delegated authority — implied by the whole sequence rather than spelled out."
+      "If you press for a fully messianic reading in chapter 2, 1 Sam 21–22 never grounds David’s act in royal privilege, Jesus never hands grain to anyone, and Mark never says “king” or “Messiah” here.",
+      "If you press for a coherent unified defense, Mark still leaves the disciples’ hunger unstated and jumps from a non-Sabbath story (vv. 25–26) and a universal maxim (v. 27) to a personal lordship claim (v. 28).",
+      "If you try to read Mark’s ethnic biography, Gentile-mission policy, or pre-Markan Aramaic wording off 2:23–28, you are importing answers that this passage alone cannot supply."
     ],
     "wouldChange": [
-      "An early Jewish reading of Nob that explicitly grounds an exception in David’s anointing would strengthen Model D over Model C.",
-      "An unambiguous generic use of singular ὁ υἱὸς τοῦ ἀνθρώπου in a comparable Greek context would strengthen Model A; independent early witness to the paired sayings would help test Model B.",
-      "An early witness linking Mark 2:27a directly to ὥστε without the maxim would support E2, while clear proof of separate pre-Markan transmission would strengthen E1."
+      "An early Jewish reading of Nob explicitly grounding an exception in David’s anointing would decisively strengthen Model D over Model C.",
+      "An unambiguous generic use of singular ὁ υἱὸς τοῦ ἀνθρώπου in a comparable Greek context — or independent early attestation of vv. 27–28 together — would strengthen Models A and B.",
+      "Clear evidence linking Mark’s Sabbath wording directly to Paul’s letters (or proving Mark 7:19 is an editorial abolition of Torah for all believers) would shift the Torah-agenda question toward Dautzenberg."
     ],
-    "closingTitle": "Do the two halves work together?",
+    "closingTitle": "Coherent theology, or stitched traditions?",
     "closing": [
-      "They do, if we let David carry both ideas at once. Need and leadership are wound together in vv. 25–26: David is hungry and in need, yet Mark also reshapes the story so David acts and gives to “those with him.” Verse 27 draws out the first idea — saying what holy institutions are for — and verse 28 draws out the second — saying who has authority to decide. Read that way, “so then” (ὥστε) gathers up David’s responsibility for his companions alongside the creation purpose of the day.",
-      "They pull apart as soon as you force David to do only one job. If David illustrates nothing but generic human hunger (Model A), v. 28’s personal claim arrives out of nowhere. If David illustrates nothing but royal privilege (a flat version of Model D), v. 27’s universal maxim gets in the way.",
-      "Even on the best integrated reading, the seam still shows: 1 Samuel 21 has no Sabbath, v. 27 has no leader, and Jesus never hands anyone grain. Earlier units may well have been joined here (Models B and E1) — yet whoever joined them saw that a leader who answers for his people and a day made for people belong inside the same defense."
+      "The sharpest mistake in reading Mark 2:23–28 is forcing a false choice between “Mark wrote a flawless theological syllogism” and “Mark simply blundered.” Look at what survives without either extreme: if you read Mark’s finished scene as one defense, personal (and quietly Davidic) authority is the only way vv. 25–26 and v. 28 hang together — David carries both need and leaderly responsibility for “those with him,” v. 27 draws out the first, and v. 28 draws out the second.",
+      "At the same time, we have to let the seams stay visible. A non-Sabbath story, a mistaken high priest, unstated hunger, and an abrupt mid-speech restart are exactly what you expect when an ancient writer compiles inherited traditions loosely — or writes for dramatic escalation rather than deductive rigor. That is why Matthew and Luke did not leave Mark’s wording alone.",
+      "The payoff of this skepticism is clarity. You do not need to settle Mark’s ethnicity, prove he read Paul’s letters, or trust an unverifiable pre-Markan timeline to see what Mark 2:23–28 actually does: it defends the disciples through Jesus’ own authority over the Sabbath — while leaving enough rough edges that the earliest readers of Mark felt compelled to smooth them out."
     ]
   },
   "bibliography": [
@@ -2694,6 +2831,12 @@
       "basis": "read"
     },
     {
+      "key": "Josephus & Aristeas",
+      "cite": "Josephus, Jewish War 5.99 (Unleavened Bread on Nisan 14) and Letter of Aristeas §§305–306 (“all the Jews” washing before prayer).",
+      "url": "https://www.sefaria.org/Letter_of_Aristeas.305?lang=en",
+      "basis": "read"
+    },
+    {
       "key": "Kingsbury 1983",
       "cite": "Jack Dean Kingsbury, The Christology of Mark’s Gospel (Fortress, 1983), pp. 55, 84.",
       "basis": "read"
@@ -2825,6 +2968,12 @@
       "cite": "Mikeal C. Parsons, Luke, Paideia (Baker Academic), 2015, on Luke 6:1–5.",
       "basis": "read",
       "url": "https://bible-canvas.app/?verse=luke-6-1&reader=commentary"
+    },
+    {
+      "key": "Paul, Gal 2 & Rom 14",
+      "cite": "Paul, Galatians 2:11–14 (Antioch meal conflict) and Romans 14:5–9, 14–20 (keeping days, Christ’s lordship, and cleanness), c. 50–57 CE.",
+      "url": "https://bible.usccb.org/bible/romans/14",
+      "basis": "read"
     },
     {
       "key": "Philo",
