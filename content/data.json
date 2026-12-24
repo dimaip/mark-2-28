@@ -1567,8 +1567,8 @@
           },
           {
             "id": "3.4",
-            "title": "Who is Mark — and is he liberating Gentile Christians from the Sabbath?",
-            "claim": "Does Mark write with a Pauline or Gentile-mission agenda suspending Sabbath observance, or argue inside Judaism — and how much can we know about Mark’s own background?",
+            "title": "Was Mark Jewish — and did he have an anti-Law agenda?",
+            "claim": "Are Mark’s ethnicity and his stance on Torah separable — and does 2:28 advance a Pauline/Gentile liberation from the Sabbath or argue inside Judaism?",
             "favours": "open",
             "bearsOn": {
               "A": "neutral",
@@ -1589,29 +1589,29 @@
                 "basis": "read"
               },
               {
-                "text": "Mark’s cultural explanations (7:2–4 on washing, 14:12 on Passover, 15:42 on preparation day) and Aramaic translations show a writer addressing an audience that includes Gentiles unfamiliar with Judean customs.",
+                "text": "Mark explains Jewish washing customs (7:2–4), Aramaic phrases (5:41; 7:34), qorban (7:11), coinage (12:42), and Preparation Day (15:42), conflates Nisan 14 with Unleavened Bread (14:12), and mentions a woman divorcing her husband (10:12, reflecting Roman rather than Mosaic law) — all pointing to a Gentile-inclusive or Roman setting.",
                 "ref": "Donahue & Harrington 2002, Mark 2:23–28; Jamieson 2026, pp. 192–94",
                 "basis": "read"
               }
             ],
             "contra": [
               {
-                "text": "Mark never uses the noun νόμος, makes Jesus argue from “what is lawful” in 3:4, tightens divorce in 10:2–12, defends Mosaic honor-parents in 7:8–13, and shows followers keeping Sabbath in 15:42–16:1. Loader and Van Maaren read 2:28 as personal authority within continuing observance, not Gentile release.",
+                "text": "Mark never uses the noun νόμος, sends a healed leper to offer what Moses commanded (1:44), defends Mosaic honor-parents (7:8–13), has a scribe agree with Jesus on the greatest commandments (12:28–34), tightens divorce (10:2–12), asks what is lawful on Sabbath (3:4), and shows followers resting on Sabbath (15:42–16:1). Loader and Van Maaren read 2:28 as personal authority within continuing observance, not wholesale Law abolition.",
                 "ref": "Van Maaren 2019, pp. 301–4; Van Maaren 2024, pp. 54–57; Loader 1997, pp. 34–35",
                 "basis": "read"
               },
               {
-                "text": "Paul’s closest Sabbath-adjacent passage (Rom 14:5–9) never mentions Sabbath, David, or Mark’s maxim, and permits differing practice rather than defending a specific act — weak evidence for direct Pauline borrowing on Sabbath.",
-                "ref": "Paul, Gal 2 & Rom 14; Meier 2009, pp. 394–97",
+                "text": "Even Mark 7:19 (“declaring all foods clean”) is fiercely disputed: Crossley and Boyarin restrict 7:1–23 to unwashed hands rather than kosher food laws, Rudolph reads it as a Gentile-only exemption, and Williams argues καθαρίζων is physiological (“the stomach/latrine purges all foods”). Meanwhile Rom 14:5–9 never mentions Sabbath, David, or Mark’s maxim.",
+                "ref": "Crossley 2010, pp. 29–30; Boyarin 2012, pp. 66–70; Rudolph 2002, pp. 303–5, 310; Williams 2024, pp. 371–91; Paul, Gal 2 & Rom 14",
                 "basis": "read"
               },
               {
-                "text": "Cultural explanations and broad festival dates cannot prove Mark was an ignorant Gentile: Josephus uses broad Passover/Unleavened Bread wording (War 5.99), the Jewish Letter of Aristeas (§§305–306) generalizes about “all the Jews,” and a Jewish Paul could relax requirements for Gentiles without ceasing to be Jewish.",
+                "text": "Ethnicity and Torah stance are logically independent: Josephus also uses broad Passover/Unleavened Bread wording (War 5.99), the Jewish Letter of Aristeas (§§305–306) generalizes about “all the Jews,” cultural explanations reveal the audience’s needs rather than the author’s birth, and a Jewish Paul could relax Gentile requirements without ceasing to be Jewish.",
                 "ref": "Josephus & Aristeas; Oliver 2012, p. 182 n. 443; Yarbro Collins 2007, pp. 6, 345–47",
                 "basis": "read"
               }
             ],
-            "status": "Mark 2:23–28 never directly addresses what Gentiles must observe, nor settles Mark’s biography or direct use of Paul’s letters. Whether Mark had a Gentile-liberating Torah agenda depends on weighing the entire Gospel (above all 7:1–23), not reading it off 2:28."
+            "status": "We cannot establish Mark’s ethnicity from his cultural explanations, nor infer an anti-Law manifesto from 2:23–28 alone. Across the whole Gospel, Mark’s Jesus exercises sovereign authority over specific practices without treating Torah as bad — leaving Gentile Sabbath policy underdetermined."
           },
           {
             "id": "3.5",
@@ -3051,6 +3051,11 @@
       "basis": "read"
     },
     {
+      "key": "Rudolph 2002",
+      "cite": "David J. Rudolph, “Jesus and the Food Laws: A Reassessment of Mark 7:19b,” Evangelical Quarterly 74.4 (2002), pp. 291–311 (esp. 303–5, 310).",
+      "basis": "read"
+    },
+    {
       "key": "Samuel",
       "cite": "1 Samuel 21–22, 30. Hebrew numbering and Septuagint (1 Kingdoms), compared with English versification.",
       "url": "https://bible.usccb.org/bible/1samuel/21",
@@ -3139,6 +3144,12 @@
       "key": "Williams 2023",
       "cite": "Logan Williams, “Melchizedek, the Son of Man, and Eschatological Jubilee: The Sin-Forgiving Messiahs in 11QMelchizedek and Mark,” JSNT 46.2 (2023), pp. 111–49 (esp. 134–36).",
       "url": "https://doi.org/10.1177/0142064X231191176",
+      "basis": "read"
+    },
+    {
+      "key": "Williams 2024",
+      "cite": "Logan Williams, “The Stomach Purifies All Foods: Jesus’ Anatomical Argument in Mark 7.18–19,” NTS 70 (2024), pp. 371–91.",
+      "url": "https://doi.org/10.1017/S0028688523000516",
       "basis": "read"
     },
     {
