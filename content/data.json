@@ -2,7 +2,7 @@
   "meta": {
     "title": "Who Is Lord of the Sabbath?",
     "subtitle": "Mark 2:23–28 — David at Nob, the Son of Man, and how to read Mark",
-    "lede": "When Pharisees ask why Jesus’ disciples are doing what is “not lawful” on the Sabbath, Jesus answers with a rewritten story about David eating forbidden bread, a universal saying about what the Sabbath is for, and a claim that the Son of Man is lord even of the Sabbath. On what grounds does he defend them — human need, or his own authority? Did Mark craft a coherent argument here, or stitch rough traditions together without smoothing out the seams? And does his reply liberate Gentile believers from the Sabbath (like Paul), or argue inside Judaism? This page sets out the primary texts, five competing models, and twenty-seven arguments — including how far we can reliably see behind Mark’s Greek.",
+    "lede": "When Pharisees ask why Jesus’ disciples are doing what is “not lawful” on the Sabbath, Jesus answers with a rewritten story about David eating forbidden bread, a universal saying about what the Sabbath is for, and a claim that the Son of Man is lord even of the Sabbath. On what grounds does he defend them — human need, or his own authority? Did Mark craft a coherent argument here, or stitch rough traditions together without smoothing out the seams? And does his reply liberate Gentile believers from the Sabbath (like Paul), or argue inside Judaism? This page sets out the primary texts, five competing models, and twenty-eight arguments — including how far we can reliably see behind Mark’s Greek.",
     "basisLegend": {
       "read": "Relevant passage checked directly in the cited text or apparatus",
       "review": "Known through a review, abstract or limited preview",
@@ -656,7 +656,7 @@
     ]
   },
   "models": {
-    "intro": "Every explanation of Mark 2:23–28 has to account for the whole defense — why Jesus invokes a rewritten David story (vv. 25–26) and what he claims with the Sabbath maxim and Son of Man (vv. 27–28). Select any model to trace its bearing across all twenty-seven arguments.",
+    "intro": "Every explanation of Mark 2:23–28 has to account for the whole defense — why Jesus invokes a rewritten David story (vv. 25–26) and what he claims with the Sabbath maxim and Son of Man (vv. 27–28). Select any model to trace its bearing across all twenty-eight arguments.",
     "items": [
       {
         "id": "A",
@@ -1567,54 +1567,6 @@
           },
           {
             "id": "3.4",
-            "title": "Was Mark Jewish — and did he have an anti-Law agenda?",
-            "claim": "Are Mark’s ethnicity and his stance on Torah separable — and does 2:28 advance a Pauline/Gentile liberation from the Sabbath or argue inside Judaism?",
-            "favours": "open",
-            "bearsOn": {
-              "A": "neutral",
-              "B": "neutral",
-              "C": "neutral",
-              "D": "neutral",
-              "E": "neutral"
-            },
-            "pro": [
-              {
-                "text": "Dautzenberg argues vv. 25–27 presuppose Sabbath’s validity while v. 28 places the Son of Man above it, suspending compulsory Sabbath observance for Gentile churches navigating the Decalogue within a wider Hellenistic Jewish-Christian mission (comparable to Paul’s Rom 14:5–9).",
-                "ref": "Dautzenberg 1991, pp. 243–46; Paul, Gal 2 & Rom 14",
-                "basis": "read"
-              },
-              {
-                "text": "Marcus identifies real Pauline affinities across Mark (especially around the cross and food in 7:15–19), and Ferguson links 3:1–6’s hardened hearts to Mark 8 within a case for Pauline letter engagement.",
-                "ref": "Marcus 2000, pp. 19–24, 73–75; Ferguson 2019, pp. 4, 121–22",
-                "basis": "read"
-              },
-              {
-                "text": "Mark explains Jewish washing customs (7:2–4), Aramaic phrases (5:41; 7:34), qorban (7:11), coinage (12:42), and Preparation Day (15:42), conflates Nisan 14 with Unleavened Bread (14:12), and mentions a woman divorcing her husband (10:12, reflecting Roman rather than Mosaic law) — all pointing to a Gentile-inclusive or Roman setting.",
-                "ref": "Donahue & Harrington 2002, Mark 2:23–28; Jamieson 2026, pp. 192–94",
-                "basis": "read"
-              }
-            ],
-            "contra": [
-              {
-                "text": "Mark never uses the noun νόμος, sends a healed leper to offer what Moses commanded (1:44), defends Mosaic honor-parents (7:8–13), has a scribe agree with Jesus on the greatest commandments (12:28–34), tightens divorce (10:2–12), asks what is lawful on Sabbath (3:4), and shows followers resting on Sabbath (15:42–16:1). Loader and Van Maaren read 2:28 as personal authority within continuing observance, not wholesale Law abolition.",
-                "ref": "Van Maaren 2019, pp. 301–4; Van Maaren 2024, pp. 54–57; Loader 1997, pp. 34–35",
-                "basis": "read"
-              },
-              {
-                "text": "Even Mark 7:19 (“declaring all foods clean”) is fiercely disputed: Crossley and Boyarin restrict 7:1–23 to unwashed hands rather than kosher food laws, Rudolph reads it as a Gentile-only exemption, and Williams argues καθαρίζων is physiological (“the stomach/latrine purges all foods”). Meanwhile Rom 14:5–9 never mentions Sabbath, David, or Mark’s maxim.",
-                "ref": "Crossley 2010, pp. 29–30; Boyarin 2012, pp. 66–70; Rudolph 2002, pp. 303–5, 310; Williams 2024, pp. 371–91; Paul, Gal 2 & Rom 14",
-                "basis": "read"
-              },
-              {
-                "text": "Ethnicity and Torah stance are logically independent: Josephus also uses broad Passover/Unleavened Bread wording (War 5.99), the Jewish Letter of Aristeas (§§305–306) generalizes about “all the Jews,” cultural explanations reveal the audience’s needs rather than the author’s birth, and a Jewish Paul could relax Gentile requirements without ceasing to be Jewish.",
-                "ref": "Josephus & Aristeas; Oliver 2012, p. 182 n. 443; Yarbro Collins 2007, pp. 6, 345–47",
-                "basis": "read"
-              }
-            ],
-            "status": "We cannot establish Mark’s ethnicity from his cultural explanations, nor infer an anti-Law manifesto from 2:23–28 alone. Across the whole Gospel, Mark’s Jesus exercises sovereign authority over specific practices without treating Torah as bad — leaving Gentile Sabbath policy underdetermined."
-          },
-          {
-            "id": "3.5",
             "title": "Where is the king in chapter 2?",
             "claim": "Does chapter 2 itself identify the Son of Man as David’s royal heir?",
             "pro": [
@@ -1640,6 +1592,89 @@
               "E": "neutral"
             },
             "favours": "christ"
+          },
+          {
+            "id": "3.5",
+            "title": "Was Mark Jewish or Gentile — and does it matter here?",
+            "claim": "Do Mark’s cultural explanations and apparent slips prove a Gentile author, or a Greek-speaking Jew writing for a mixed/Gentile audience?",
+            "favours": "open",
+            "bearsOn": {
+              "A": "neutral",
+              "B": "neutral",
+              "C": "neutral",
+              "D": "neutral",
+              "E": "neutral"
+            },
+            "pro": [
+              {
+                "text": "Mark explains Jewish washing customs (“the Pharisees and all the Jews,” 7:2–4), translates Aramaic (5:41; 7:34), explains qorban (7:11), coinage (12:42), and Preparation Day (15:42), and assumes a woman can divorce her husband (10:12, reflecting Roman rather than Mosaic law) — all pointing to a Gentile-inclusive or Roman milieu.",
+                "ref": "Donahue & Harrington 2002, Mark 2:23–28; Boring 2006, pp. 88–94",
+                "basis": "read"
+              },
+              {
+                "text": "Apparent slips — calling Nisan 14 “the first day of Unleavened Bread” (14:12) and naming Abiathar instead of Ahimelech (2:26) — have long been cited as signs of an author standing outside Judean scribal culture.",
+                "ref": "Sariola 1990; Marcus 2000, pp. 19–24",
+                "basis": "read"
+              }
+            ],
+            "contra": [
+              {
+                "text": "Every supposed “Gentile giveaway” has Jewish parallels: Josephus uses broad Passover/Unleavened Bread wording on Nisan 14 (War 5.99), and the Jewish Letter of Aristeas (§§305–306) generalizes about “all the Jews” washing hands in an outsider voice. Cultural glosses tell us what Mark’s audience needed explained, not Mark’s birth.",
+                "ref": "Josephus & Aristeas; Oliver 2012, p. 182 n. 443; Yarbro Collins 2007, pp. 6, 345–47",
+                "basis": "read"
+              },
+              {
+                "text": "Mark’s Greek is steeped in Semitisms, pesher-style Scripture fusion (1:2–3; 12:1–12), and authentic intra-Jewish disputes rather than Gentile caricatures, and earliest Christian memory (Papias; Col 4:10–11, if the same Mark) never remembers the evangelist as a Gentile.",
+                "ref": "Marcus 2000, pp. 19–24; Crossley 2010, pp. 29–30",
+                "basis": "read"
+              }
+            ],
+            "rejoinder": [
+              {
+                "text": "Crucially, ethnicity and Torah stance are logically independent: Paul was an unmistakably Jewish Pharisee who relaxed Gentile obligations, while a Gentile God-fearer could revere Israel’s Law. Neither biography settles Mark 2:23–28.",
+                "ref": "Yarbro Collins 2007, p. 6; Paul, Gal 2 & Rom 14",
+                "basis": "read"
+              }
+            ],
+            "status": "A Greek-speaking Jewish author writing for a mixed or Gentile audience fits the evidence at least as well as a Gentile author — and either way, Mark’s biography remains unproven and cannot dictate how we read 2:23–28."
+          },
+          {
+            "id": "3.6",
+            "title": "Did Mark have an anti-Law or Gentile-liberation agenda (like Paul)?",
+            "claim": "Does Mark 2:28 suspend Sabbath observance for Gentile believers, or assert Jesus’ authority within continuing Torah observance?",
+            "favours": "open",
+            "bearsOn": {
+              "A": "neutral",
+              "B": "neutral",
+              "C": "neutral",
+              "D": "neutral",
+              "E": "neutral"
+            },
+            "pro": [
+              {
+                "text": "Dautzenberg argues vv. 25–27 presuppose Sabbath’s validity while v. 28 places the Son of Man above it, releasing Gentile churches from compulsory Sabbath observance within a wider Hellenistic Jewish-Christian mission (comparable to Paul’s Rom 14:5–9).",
+                "ref": "Dautzenberg 1991, pp. 243–46; Paul, Gal 2 & Rom 14",
+                "basis": "read"
+              },
+              {
+                "text": "Marcus notes real Pauline affinities across Mark (especially around the cross and food in 7:15–19), Ferguson links 3:1–6’s hardened hearts to Mark 8 within a case for Pauline letter engagement, and Jamieson presses 7:27 and 13:9–10 on Gentile proclamation.",
+                "ref": "Marcus 2000, pp. 73–75; Ferguson 2019, pp. 4, 121–22; Jamieson 2026, pp. 192–94",
+                "basis": "read"
+              }
+            ],
+            "contra": [
+              {
+                "text": "Mark never uses the noun νόμος, sends a healed leper to offer what Moses commanded (1:44), defends Mosaic honor-parents (7:8–13), has a scribe agree with Jesus on the greatest commandments (12:28–34), tightens divorce (10:2–12), asks what is lawful on Sabbath (3:4), and shows followers resting on Sabbath (15:42–16:1). Loader and Van Maaren read 2:28 as personal authority within continuing observance, not wholesale Law abolition.",
+                "ref": "Van Maaren 2019, pp. 301–4; Van Maaren 2024, pp. 54–57; Loader 1997, pp. 34–35",
+                "basis": "read"
+              },
+              {
+                "text": "Even Mark 7:19 (“declaring all foods clean”) is fiercely disputed: Crossley and Boyarin restrict 7:1–23 to unwashed hands rather than kosher food laws, Rudolph reads it as a Gentile-only exemption, and Williams argues καθαρίζων is physiological (“the stomach/latrine purges all foods”). Meanwhile Rom 14:5–9 never mentions Sabbath, David, or Mark’s maxim.",
+                "ref": "Crossley 2010, pp. 29–30; Boyarin 2012, pp. 66–70; Rudolph 2002, pp. 303–5, 310; Williams 2024, pp. 371–91; Paul, Gal 2 & Rom 14; Meier 2009, pp. 394–97",
+                "basis": "read"
+              }
+            ],
+            "status": "Mark’s Jesus never treats Torah as bad, nor lays out a systematic anti-Law program; he exercises sovereign authority over specific practices, leaving Gentile Sabbath policy underdetermined by 2:23–28 alone."
           }
         ]
       },
