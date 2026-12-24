@@ -2,7 +2,7 @@
   "meta": {
     "title": "Who Is Lord of the Sabbath?",
     "subtitle": "Mark 2:23–28 — David at Nob, the Son of Man, and how to read Mark",
-    "lede": "When Pharisees ask why Jesus’ disciples are doing what is “not lawful” on the Sabbath, Jesus answers with a rewritten story about David eating forbidden bread, a universal saying about what the Sabbath is for, and a claim that the Son of Man is lord even of the Sabbath. On what grounds does he defend them — human need, or his own authority? Did Mark craft a coherent argument here, or stitch rough traditions together without smoothing out the seams? And does his reply liberate Gentile believers from the Sabbath (like Paul), or argue inside Judaism? This page sets out the primary texts, five competing models, and twenty-six arguments — including how far we can reliably see behind Mark’s Greek.",
+    "lede": "When Pharisees ask why Jesus’ disciples are doing what is “not lawful” on the Sabbath, Jesus answers with a rewritten story about David eating forbidden bread, a universal saying about what the Sabbath is for, and a claim that the Son of Man is lord even of the Sabbath. On what grounds does he defend them — human need, or his own authority? Did Mark craft a coherent argument here, or stitch rough traditions together without smoothing out the seams? And does his reply liberate Gentile believers from the Sabbath (like Paul), or argue inside Judaism? This page sets out the primary texts, five competing models, and twenty-seven arguments — including how far we can reliably see behind Mark’s Greek.",
     "basisLegend": {
       "read": "Relevant passage checked directly in the cited text or apparatus",
       "review": "Known through a review, abstract or limited preview",
@@ -656,7 +656,7 @@
     ]
   },
   "models": {
-    "intro": "Every explanation of Mark 2:23–28 has to account for the whole defense — why Jesus invokes a rewritten David story (vv. 25–26) and what he claims with the Sabbath maxim and Son of Man (vv. 27–28). Select any model to trace its bearing across all twenty-four arguments.",
+    "intro": "Every explanation of Mark 2:23–28 has to account for the whole defense — why Jesus invokes a rewritten David story (vv. 25–26) and what he claims with the Sabbath maxim and Son of Man (vv. 27–28). Select any model to trace its bearing across all twenty-seven arguments.",
     "items": [
       {
         "id": "A",
@@ -2011,6 +2011,54 @@
               }
             ],
             "status": "Include the major pre-Markan reconstructions and credit their proponents, but hold them lightly: none is independently verifiable, and our reading of Mark’s finished text should survive even if every pre-Markan timeline proves wrong."
+          },
+          {
+            "id": "5.6",
+            "title": "Did this grainfield dispute actually happen in Jesus’ ministry?",
+            "claim": "Does Mark 2:23–28 preserve a historical Galilean clash over Sabbath practice, or is the scene a post-Easter Christian creation?",
+            "favours": "open",
+            "bearsOn": {
+              "A": "neutral",
+              "B": "neutral",
+              "C": "neutral",
+              "D": "neutral",
+              "E": "neutral"
+            },
+            "pro": [
+              {
+                "text": "The dispute fits pre-70 rural Palestinian Judaism rather than post-Easter Gentile churches, whose live question was whether to observe the Sabbath at all (Rom 14:5–6; Gal 4:10; Col 2:16), not whether hand-plucking grain counts as harvesting.",
+                "ref": "Crossley & Myles 2023, ch. 7; Crossley 2010, pp. 29–30",
+                "basis": "read"
+              },
+              {
+                "text": "Back defends 2:23–27 as early/historical material (while omitting 2:28 on p. 2622), Casey reconstructs an Aramaic exchange behind the whole dispute, and Evans asks why an inventing early church would pick 1 Samuel 21 — a text with no Sabbath and a disputed priest’s name.",
+                "ref": "Back 2011, pp. 2597–2633; Casey 2011, pp. 1360–68; Evans 2011, p. 1227 n. 25",
+                "basis": "read"
+              },
+              {
+                "text": "Even if individual scenes cannot be authenticated line by line, the broader pattern of Jesus clashing with contemporaries over Sabbath practice is multiply attested across Mark, Luke’s special material (13:10–17; 14:1–6), and John (5; 9).",
+                "ref": "Allison 2005, pp. 160–63; Dunn 2013, pp. 21–22; Keith 2024",
+                "basis": "read"
+              }
+            ],
+            "contra": [
+              {
+                "text": "Bultmann and Sanders note the artificial staging: Pharisees lurk in a Galilean grainfield on a Sabbath to police the disciples (not Jesus himself — a classic clue for post-Easter communities defending their own conduct) and vanish just as quickly.",
+                "ref": "Sanders 1985, p. 265; Sanders 1993, ch. 14; Bultmann 1963, pp. 63–69",
+                "basis": "read"
+              },
+              {
+                "text": "Meier judges vv. 23–26 inauthentic: in an agonistic debate, challenging Pharisees with “Have you never read?” while naming the wrong priest and leaving out the Sabbath would have drawn mockery rather than deadly hostility; he leaves only v. 27 open as possibly authentic and treats v. 28 as a Christian addition.",
+                "ref": "Meier 2009, pp. 275–93",
+                "basis": "read"
+              },
+              {
+                "text": "Because Mark 2:23–28 is singly attested (Matthew and Luke depend on Mark) and embedded in a crafted five-part controversy cycle (2:1–3:6), even scholars who defend a historical core disagree sharply on which verses go back to Jesus.",
+                "ref": "Nina Collins 2014, pp. 52–67; Keith 2024",
+                "basis": "read"
+              }
+            ],
+            "status": "Historians have strong grounds for the broad pattern — Jesus debated how to keep the Sabbath within Judaism — but very limited grounds for proving that this specific grainfield scene occurred as narrated, or which exact verses came from Jesus."
           }
         ]
       }
@@ -2556,7 +2604,7 @@
       {
         "when": "4 · Speculative behind Mark",
         "reading": "both",
-        "text": "Pre-Markan reconstructions (Casey’s Aramaic idiom, Dunn’s two-stage shift, Meier’s, Loader’s, or Vouga’s strata) are valuable hypotheses for why the seams exist — but they contradict one another and have zero independent witnesses. Keep them on the table, hold them skeptically, and remember that only the shift from Mark to Matthew and Luke can be observed directly."
+        "text": "Pre-Markan reconstructions (Casey’s Aramaic idiom, Dunn’s two-stage shift, Meier’s, Loader’s, or Vouga’s strata) are valuable hypotheses for why the seams exist — but they contradict one another and have zero independent witnesses. Likewise on the historical Jesus: the broad pattern of Sabbath disputes within Judaism is strongly attested, whereas authenticating this specific grainfield scene or its exact wording remains beyond proof (Meier and Sanders vs. Back, Casey, and Crossley). Only the shift from Mark to Matthew and Luke can be observed directly."
       }
     ],
     "weakLinks": [
@@ -2647,6 +2695,11 @@
       "basis": "read"
     },
     {
+      "key": "Bultmann 1963",
+      "cite": "Rudolf Bultmann, The History of the Synoptic Tradition, trans. John Marsh (Blackwell, 1963), pp. 16, 63–69 (cited via Sanders 1985 and Keith 2024).",
+      "basis": "reported"
+    },
+    {
       "key": "Carroll 2012",
       "cite": "John T. Carroll, Luke: A Commentary, NTL (Westminster John Knox), 2012, on Luke 6:1–5.",
       "basis": "read",
@@ -2666,6 +2719,11 @@
       "key": "Chrysostom, Hom. Matt. 39.3",
       "cite": "John Chrysostom, Homilies on the Gospel of Matthew, Homily 39.3 (c. 390 CE).",
       "url": "https://www.newadvent.org/fathers/200139.htm",
+      "basis": "read"
+    },
+    {
+      "key": "Crossley & Myles 2023",
+      "cite": "James G. Crossley & Robert J. Myles, Jesus: A Life in Class Conflict (Zer0 Books, 2023), ch. 7.",
       "basis": "read"
     },
     {
@@ -2837,6 +2895,11 @@
       "basis": "read"
     },
     {
+      "key": "Keith 2024",
+      "cite": "Chris Keith (ed.), The Next Quest for the Historical Jesus (Eerdmans, 2024), on memory, localization, and form-critical limits.",
+      "basis": "read"
+    },
+    {
       "key": "Kingsbury 1983",
       "cite": "Jack Dean Kingsbury, The Christology of Mark’s Gospel (Fortress, 1983), pp. 55, 84.",
       "basis": "read"
@@ -2996,6 +3059,11 @@
     {
       "key": "Sanders & Davies 1989",
       "cite": "E. P. Sanders & Margaret Davies, Studying the Synoptic Gospels (SCM / Trinity Press, 1989), pp. 73–74, 99–100, 125.",
+      "basis": "read"
+    },
+    {
+      "key": "Sanders 1985",
+      "cite": "E. P. Sanders, Jesus and Judaism (Fortress Press, 1985), pp. 264–67.",
       "basis": "read"
     },
     {
