@@ -706,11 +706,11 @@
         ],
         "holders": [
           {
-            "year": 2011,
+            "year": 1988,
             "name": "Maurice Casey",
             "basis": "read",
-            "note": "Reconstructs Aramaic behind the saying and infers gleaning. The historical proposal need not determine Mark’s Greek.",
-            "bib": "Casey 2011"
+            "note": "Reconstructs a written Aramaic source (poor disciples taking peah; generic bar ʾĕnāšā + šallîṭ) copied unrevised by Mark — leaves Mark’s Greek narrative largely unexamined (reaffirmed 2011).",
+            "bib": "Casey 1988"
           },
           {
             "year": 2010,
@@ -1091,8 +1091,8 @@
                 "basis": "read"
               },
               {
-                "text": "On this reconstruction, Aramaic bar ʾĕnāšā expresses a general truth that includes the speaker as one instance.",
-                "ref": "Casey 2011, pp. 1360–68; Crossley 2020, pp. 39–42",
+                "text": "On Casey’s Aramaic reconstruction, bar ʾĕnāšā expresses a general truth that includes the speaker, and šallîṭ (“permitted / master over”) behind κύριος echoes the Pharisees’ own “not permitted” (v. 24).",
+                "ref": "Casey 1988, pp. 17–19; Casey 2011, pp. 1360–68; Crossley 2020, pp. 39–42",
                 "basis": "read"
               }
             ],
@@ -1300,6 +1300,11 @@
                 "text": "Jesus never hands grain to the disciples in Mark 2:23 (they pluck it themselves), and “Simon and those with him” in Mark 1:36 shows the phrase alone is not exclusively royal.",
                 "ref": "OpenGNT, Mark 1:36 and 2:23; Boring 2006, p. 91",
                 "basis": "read"
+              },
+              {
+                "text": "In 1 Sam 21:5, 4QSamᵇ preserves words missing from MT (“you [pl.] may eat of it,” echoed in LXX), showing a pre-Markan Samuel text already envisioned David’s young men eating — though Meier counters that David still arrives physically alone at Nob and Mark still shifts the giver from priest to David.",
+                "ref": "Casey 1988, pp. 8–9; Meier 2009, p. 327 n. 128",
+                "basis": "read"
               }
             ],
             "status": "The emphasis favors D and puts some pressure on a need-only analogy in C. The narrative parallel survives even if royal office is left open."
@@ -1458,7 +1463,7 @@
               },
               {
                 "text": "Casey proposes a broader Aramaic dating formula. A literary reading can also ask what the later association of Abiathar with David contributes (1 Sam 22:20–23, 23:6).",
-                "ref": "Casey 2011, p. 1364; Marcus 2000, pp. 241–42; Bowes 2022",
+                "ref": "Casey 1988, p. 8; Casey 2011, p. 1364; Marcus 2000, pp. 241–42; Bowes 2022",
                 "basis": "read"
               }
             ],
@@ -1891,8 +1896,8 @@
                 "basis": "read"
               },
               {
-                "text": "Casey’s reconstruction places the action in the context of gleaning (peah). Crossley understands the speaker as included in a broader human reference.",
-                "ref": "Casey 2011, p. 1364; Crossley 2010, pp. 29–30",
+                "text": "Casey cites hyperbolic rabbinic Sabbath maxims — R. Jose the Galilean and R. Aqiba’s “make your Sabbath profane, and do not depend on people” (b. Shabb. 118a) — to show sweeping sayings could authorize narrow lenient rulings (he reconstructs poor disciples taking peah), though critics note Mark never mentions poverty or hunger and Casey must quietly add “obedient to God” to curb v. 28.",
+                "ref": "Casey 1988, pp. 1–4, 14–19; Casey 2011, p. 1364; Crossley 2010, pp. 29–30; Meier 2009, pp. 322–24",
                 "basis": "read"
               }
             ],
@@ -1924,8 +1929,8 @@
                 "basis": "read"
               },
               {
-                "text": "Doering cites ostraca apparently recording Sabbath dispatches of food. These concern transport, a different activity, but caution against assuming uniform practice.",
-                "ref": "Doering 2010, p. 569",
+                "text": "Doering cites ostraca apparently recording Sabbath dispatches of food. These concern transport, a different activity, but caution against assuming uniform practice. Casey further argues hand-plucking was not universally banned before the third century and dismisses Philo’s rule as Alexandrian exaggeration — a reading Doering directly contests.",
+                "ref": "Doering 2010, p. 569; Casey 1988, pp. 5–8; Doering 2015, p. 40 n. 26",
                 "basis": "read"
               }
             ],
@@ -2023,8 +2028,8 @@
             },
             "pro": [
               {
-                "text": "Major scholars offer distinct diachronic reconstructions worth knowing: Casey (2011) reconstructs an Aramaic bar ʾĕnāšā dispute; Dunn (2013) traces a pre-Markan universal/idiomatic saying reframed by Mark; Meier (2009, pp. 283–93) separates Christian vv. 23–26, possibly authentic v. 27, and Markan v. 28; Loader (1997, p. 44 n. 82) compares an early v. 27 expansion with Vouga’s view that vv. 23–26, 28 preceded v. 27.",
-                "ref": "Casey 2011, pp. 1360–68; Dunn 2013, pp. 21–22, 33–34; Meier 2009, pp. 283–93; Loader 1997, p. 44 n. 82",
+                "text": "Major scholars offer distinct diachronic reconstructions worth knowing: Casey (1988; 2011) reconstructs an Aramaic bar ʾĕnāšā dispute; Dunn (2013) traces a pre-Markan universal/idiomatic saying reframed by Mark; Meier (2009, pp. 283–93) separates Christian vv. 23–26, possibly authentic v. 27, and Markan v. 28; Loader (1997, p. 44 n. 82) compares an early v. 27 expansion with Vouga’s view that vv. 23–26, 28 preceded v. 27.",
+                "ref": "Casey 1988, pp. 1–23; Casey 2011, pp. 1360–68; Dunn 2013, pp. 21–22, 33–34; Meier 2009, pp. 283–93; Loader 1997, p. 44 n. 82",
                 "basis": "read"
               },
               {
@@ -2062,12 +2067,12 @@
             "pro": [
               {
                 "text": "The dispute fits pre-70 rural Palestinian Judaism rather than post-Easter Gentile churches, whose live question was whether to observe the Sabbath at all (Rom 14:5–6; Gal 4:10; Col 2:16), not whether hand-plucking grain counts as harvesting.",
-                "ref": "Crossley & Myles 2023, ch. 7; Crossley 2010, pp. 29–30",
+                "ref": "Casey 1988, p. 20; Crossley & Myles 2023, ch. 7; Crossley 2010, pp. 29–30",
                 "basis": "read"
               },
               {
-                "text": "Back defends 2:23–27 as early/historical material (while omitting 2:28 on p. 2622), Casey reconstructs an Aramaic exchange behind the whole dispute, and Evans asks why an inventing early church would pick 1 Samuel 21 — a text with no Sabbath and a disputed priest’s name.",
-                "ref": "Back 2011, pp. 2597–2633; Casey 2011, pp. 1360–68; Evans 2011, p. 1227 n. 25",
+                "text": "Back defends 2:23–27 as early/historical material (while omitting 2:28 on p. 2622), Casey reconstructs a written Aramaic exchange behind the whole dispute (arguing Mark copied it unrevised), and Evans asks why an inventing early church would pick 1 Samuel 21 — a text with no Sabbath and a disputed priest’s name.",
+                "ref": "Back 2011, pp. 2597–2633; Casey 1988, pp. 1–23; Casey 2011, pp. 1360–68; Evans 2011, p. 1227 n. 25",
                 "basis": "read"
               },
               {
@@ -2192,12 +2197,12 @@
             "bib": "Kingsbury 1983"
           },
           {
-            "year": 2011,
+            "year": 1988,
             "name": "Maurice Casey",
             "side": "anthro",
             "basis": "read",
-            "note": "Reconstructs Aramaic behind the saying and infers gleaning. This concerns the source.",
-            "bib": "Casey 2011"
+            "note": "Reconstructs a written Aramaic source (peah + generic bar ʾĕnāšā / šallîṭ); reaffirms in 2011.",
+            "bib": "Casey 1988"
           },
           {
             "year": 2003,
@@ -2739,6 +2744,12 @@
       "cite": "John T. Carroll, Luke: A Commentary, NTL (Westminster John Knox), 2012, on Luke 6:1–5.",
       "basis": "read",
       "url": "https://bible-canvas.app/?verse=luke-6-1&reader=commentary"
+    },
+    {
+      "key": "Casey 1988",
+      "cite": "Maurice Casey, “Culture and Historicity: the Plucking of the Grain (Mark 2.23–28),” NTS 34 (1988), pp. 1–23.",
+      "url": "https://doi.org/10.1017/S0028688500022177",
+      "basis": "read"
     },
     {
       "key": "Casey 2011",
